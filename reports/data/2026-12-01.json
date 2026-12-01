@@ -1,0 +1,131 @@
+{
+ "day": "2026-12-01",
+ "items": [
+  {
+   "id": 111,
+   "title": "Raising the stakes for enterprise networks with AI modernization",
+   "summary": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more network traffic than the same tasks done by human workers. As…",
+   "feed_name": "MIT Technology Review",
+   "published_at": "2026-12-01T12:00:00+00:00",
+   "fetched_at": "2026-12-01T12:06:25+00:00",
+   "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/"
+  },
+  {
+   "id": 11,
+   "title": "英伟达发布 Nemotron 4 Super 开源模型：吞吐量最高提升 5 倍，2027 年初上线",
+   "summary": "IT之家 12 月 1 日消息，英伟达今日在华盛顿 GTC 大会上宣布扩展其开源模型阵容，Nemotron 4 系列的首款模型 Nemotron 4 Super 将于 2027 年初发布，后续还将推出 Ultra 和 Lightning 两种规格。 该模型在编程、数学和多语言基准测试中的 Token 吞吐量最高可提升至 5 倍，同时保持前沿级准确性，面向长时间运行的编程与企业知识工作智能体。 IT之家注：Token 吞吐量指模型单位时间内处理或生成的词元数量，直接影响推理效率与单 GPU 可服务的用户规模。 英伟达称，该模型面向长时间运行的企业级 AI Agent，在编程、数学和多语言基准测试中，Token 吞吐量最高可提升至 5 倍，同时保持前沿模型的准确率。 Nemotron 4 系列由英伟达与 Nemotron Coalition 合作伙伴共同开发，参与方包括 Mistral、Perplexity、Databricks、CrowdStrike，以及新加入的网络安全企业 ReversingLabs 和 Veracode。 英伟达开放模型与软件副总裁 Kari Briski 表示，N",
+   "feed_name": "IT之家",
+   "published_at": "2026-12-01T11:50:28+00:00",
+   "fetched_at": "2026-12-01T12:06:22+00:00",
+   "url": "https://www.ithome.com/1/035/306.htm"
+  },
+  {
+   "id": 121,
+   "title": "Baggins End",
+   "summary": "Article URL: https://www.bagginsend.net/ Comments URL: https://news.ycombinator.com/item?id=50713737 Points: 3 # Comments: 0",
+   "feed_name": "Hacker News",
+   "published_at": "2026-12-01T11:48:09+00:00",
+   "fetched_at": "2026-12-01T12:06:37+00:00",
+   "url": "https://www.bagginsend.net/"
+  },
+  {
+   "id": 12,
+   "title": "阿维塔 11 月交付 7137 辆，07L Max 纯电版大定破万",
+   "summary": "IT之家 12 月 1 日消息，阿维塔官方刚刚公布的数据显示，2026 年 11 月全系交付 7137 辆。同期，阿维塔 07L Max 纯电版大定突破 10000 辆。 出海方面，阿维塔 1—11 月海外销量同比翻倍，但未公布海外销量具体数值。 IT之家注：大定通常指用户支付不可退或较高金额意向金、进入排产阶段的订单。 阿维塔表示，11 月新车全国交付正有序进行，将保质保供兑现用户期待。 2026 年 11 月汽车销量榜",
+   "feed_name": "IT之家",
+   "published_at": "2026-12-01T11:39:20+00:00",
+   "fetched_at": "2026-12-01T12:06:22+00:00",
+   "url": "https://www.ithome.com/1/035/304.htm"
+  },
+  {
+   "id": 141,
+   "title": "AI is coming for Santa's job. How much is a human ho-ho-ho really worth?",
+   "summary": "\"Elf Annie\" built a business selling live phone calls with Santa. Now she's facing a question familiar to workers far beyond the North Pole. What happens when AI can do your job for less?",
+   "feed_name": "NPR",
+   "published_at": "2026-12-01T11:30:00+00:00",
+   "fetched_at": "2026-12-01T12:06:37+00:00",
+   "url": "https://www.npr.org/sections/planet-money/2026/12/01/g-s1-155890/ai-is-coming-for-santas-job-how-much-is-a-human-ho-ho-ho-really-worth"
+  },
+  {
+   "id": 122,
+   "title": "Show HN: A GUI for polishing the text your coding agent writes",
+   "summary": "Article URL: https://draftmux.raine.dev/ Comments URL: https://news.ycombinator.com/item?id=50713581 Points: 6 # Comments: 0",
+   "feed_name": "Hacker News",
+   "published_at": "2026-12-01T11:29:50+00:00",
+   "fetched_at": "2026-12-01T12:06:37+00:00",
+   "url": "https://draftmux.raine.dev/"
+  },
+  {
+   "id": 91,
+   "title": "实测 LibTV APP：把「无限画布」装进口袋，随时随地都能开始创作",
+   "summary": "把「摄影机」装进口袋之后 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "feed_name": "爱范儿",
+   "published_at": "2026-12-01T10:54:11+00:00",
+   "fetched_at": "2026-12-01T12:06:25+00:00",
+   "url": "https://www.ifanr.com/1697071?utm_source=rss&utm_medium=rss&utm_campaign"
+  },
+  {
+   "id": 142,
+   "title": "U.N. says it believes Israel may have committed crimes against humanity in Lebanon",
+   "summary": "The U.N. human rights office says it has turned up \"reasonable grounds to believe\" that Israel committed war crimes and crimes against humanity in its conduct of the war in Lebanon since March.",
+   "feed_name": "NPR",
+   "published_at": "2026-12-01T10:38:36+00:00",
+   "fetched_at": "2026-12-01T12:06:37+00:00",
+   "url": "https://www.npr.org/2026/12/01/g-s1-156302/un-report-israel-lebanon"
+  },
+  {
+   "id": 112,
+   "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+   "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers. The news comes after days of speculation among AI and security researchers about a “bombshell” breakthrough in encryption, and will come as something of a relief to those who…",
+   "feed_name": "MIT Technology Review",
+   "published_at": "2026-12-01T10:25:16+00:00",
+   "fetched_at": "2026-12-01T12:06:25+00:00",
+   "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/"
+  },
+  {
+   "id": 71,
+   "title": "Anthropic 模型在基于格的后量子算法中发现弱点",
+   "summary": "Anthropic 称其内部模型在基于格的后量子算法中发现了弱点。NIST 批准的后量子加密和签名算法有三种是基于格。后量子加密流行基于格的算法是因为寻找格上的最短向量被认为是计算机领域最困难的问题之一，至今没有经典或量子算法能在多项式时间内解决该问题。Anthropic 称其发现对现有的安全系统不构成实际威胁，但动摇了对基于格的算法的长期信心。Claude 最新模型在两种格算法 ML-KEM 和 ML-DSA 中发现了缺陷，其使用的一种算法在理论上能解决 ML-KEM 和 ML-DSA 的部分数学问题，但在实际中其运行速度要比现有的加密破解方法慢得多。",
+   "feed_name": "Solidot",
+   "published_at": "2026-12-01T09:58:26+00:00",
+   "fetched_at": "2026-12-01T12:06:24+00:00",
+   "url": "https://www.solidot.org/story?sid=86040"
+  },
+  {
+   "id": 92,
+   "title": "后 AI 时代，创造力即生产力",
+   "summary": "当制造不再是少数人掌握的手艺，制造就能成为每个人的生产力 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "feed_name": "爱范儿",
+   "published_at": "2026-12-01T09:08:54+00:00",
+   "fetched_at": "2026-12-01T12:06:25+00:00",
+   "url": "https://www.ifanr.com/1697035?utm_source=rss&utm_medium=rss&utm_campaign"
+  },
+  {
+   "id": 1,
+   "title": "社区速递 168｜PITAKA 手机壳、苹果年度打分与双十一退烧",
+   "summary": "除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ... 查看全文",
+   "feed_name": "少数派",
+   "published_at": "2026-12-01T09:08:45+00:00",
+   "fetched_at": "2026-12-01T12:06:22+00:00",
+   "url": "https://sspai.com/post/119862"
+  },
+  {
+   "id": 72,
+   "title": "亚马逊透露 AI 驱动的字处理和电子表格应用挑战微软",
+   "summary": "微软云业务部门 Azure 的营收占亚马逊 AWS 部门营收的比例从两年前的 58% 增至了如今的 72%，电商巨人因此决定直接挑战微软的核心产品 Word、Excel 和 PowerPoint，它透露了自己的字处理软件 Quick Docs 和电子表格 Quick Sheets。AWS 副总裁 Swami Sivasubramanian 透露这些应用是在 AI 智能体帮助下开发的。它们将提供在线版本，计划针对惠普设备推出原生版本。亚马逊与惠普合作在 AI PC 上本地运行较低需求的任务，将更复杂的请求发送至云端以降低运营成本。企业能为员工部署这些新应用，无需额外付费，但员工必须订阅 AWS Quick 才能使用它们。用户还可以将微软 Word、Excel 和 PowerPoint 文件导入到亚马逊的对应应用中，也能导出为微软的文件格式。Quick Docs 将于 12 月开启预览，之后开放给更多用户；Quick Sheets 和 Quick Slides 则计划于 2027 年 1 月开启预览。",
+   "feed_name": "Solidot",
+   "published_at": "2026-12-01T08:58:26+00:00",
+   "fetched_at": "2026-12-01T12:06:24+00:00",
+   "url": "https://www.solidot.org/story?sid=86038"
+  },
+  {
+   "id": 2,
+   "title": "往返日本数次，这是我的东京购物地图",
+   "summary": "Hello Tokyo，下次我再带着空行李与你相见。 查看全文",
+   "feed_name": "少数派",
+   "published_at": "2026-12-01T07:00:00+00:00",
+   "fetched_at": "2026-12-01T12:06:22+00:00",
+   "url": "https://sspai.com/post/119848"
+  }
+ ]
+}
