@@ -1,0 +1,131 @@
+{
+ "day": "2026-12-03",
+ "items": [
+  {
+   "id": 121,
+   "title": "Kagi Us-East4 Outage",
+   "summary": "Article URL: https://status.kagi.com/cmx6g51q90c2t1bp7gdhw9x95 Comments URL: https://news.ycombinator.com/item?id=50733106 Points: 3 # Comments: 0",
+   "feed_name": "Hacker News",
+   "published_at": "2026-12-02T18:17:12+00:00",
+   "fetched_at": "2026-12-02T18:26:20+00:00",
+   "url": "https://status.kagi.com/cmx6g51q90c2t1bp7gdhw9x95"
+  },
+  {
+   "id": 122,
+   "title": "Subminute CI",
+   "summary": "Article URL: https://engineering.moab.com/posts/subminute-ci/ Comments URL: https://news.ycombinator.com/item?id=50732761 Points: 33 # Comments: 6",
+   "feed_name": "Hacker News",
+   "published_at": "2026-12-02T17:54:06+00:00",
+   "fetched_at": "2026-12-02T18:26:20+00:00",
+   "url": "https://engineering.moab.com/posts/subminute-ci/"
+  },
+  {
+   "id": 11,
+   "title": "谷歌发布 Gemini 4 Live / Translate 模型：延迟大降，新增 2000+ 预设语音",
+   "summary": "IT之家 12 月 3 日消息，谷歌正式推出 Gemini 4 Live 与 Gemini 4 Live Translate ，两款模型基于前代产品迭代，大幅压低实时交互延迟，同时提升语音对话与实时翻译的自然度。 Gemini 4 Live 对比前代 Gemini 3.8 Live，首音频输出速度提升 3 倍以上，初始延迟从上一代的 1 秒以上压缩至 0.39 秒 。开发者可灵活调节思考等级：简单对话保持高速响应，复杂多步任务自动提升推理强度。在高思考模式下，该模型 Tau Voice v2 得分达 79.6% ，前代 Gemini 3.8 Live 为 65.1%，在速度与推理质量间达到帕累托最优。该模型新增定制语音复刻、主动视频能力，可实时分析摄像头 / 屏幕画面，场景变化时主动发起语音提示。 Gemini 4 Live Translate 覆盖 70 多种语言 ，实时翻译启动时间较前代近乎减半，等待时长从 3 秒以上压缩至 2 秒以内，同时整体翻译准确率提升，新增自动回声消除功能，在扬声器、可穿戴设备上播放更清晰。第三方基准测试显示，该模型在翻译质量与延迟的权衡中处于第一梯队，拥",
+   "feed_name": "IT之家",
+   "published_at": "2026-12-02T17:16:49+00:00",
+   "fetched_at": "2026-12-02T18:26:17+00:00",
+   "url": "https://www.ithome.com/1/036/051.htm"
+  },
+  {
+   "id": 141,
+   "title": "'The Havana Syndrome' authors detail mysterious attacks on U.S. diplomats and spies",
+   "summary": "60 Minutes producers Michael Rey and Oriana Zill de Granados explain how foreign operatives used specialized energy weapons to inflict permanent injuries on U.S. personnel around the world.",
+   "feed_name": "NPR",
+   "published_at": "2026-12-02T17:16:12+00:00",
+   "fetched_at": "2026-12-02T18:26:21+00:00",
+   "url": "https://www.npr.org/2026/12/02/nx-s1-6054029/the-havana-syndrome-authors-detail-mysterious-attacks-on-u-s-diplomats-and-spies"
+  },
+  {
+   "id": 111,
+   "title": "How renewables can work together for cheaper power",
+   "summary": "A partnership can be a beautiful thing, especially when each member’s strengths complement the other’s. I’m thinking peanut butter and jelly, Thelma and Louise, and—of course—wind and solar power. Famously, the sun doesn’t always shine and the wind doesn’t always blow, so these key renewable resources don’t produce electricity constantly. But wind and solar are…",
+   "feed_name": "MIT Technology Review",
+   "published_at": "2026-12-02T17:01:00+00:00",
+   "fetched_at": "2026-12-02T18:26:20+00:00",
+   "url": "https://www.technologyreview.com/2026/12/02/1150434/wind-and-solar-combo/"
+  },
+  {
+   "id": 71,
+   "title": "玩家在 Steam 上减少原价购买游戏",
+   "summary": "对 1500 名美国和英国 Steam 玩家的调查显示，逾三分之二玩家会为了省钱在第三方商店购买游戏，近半数人购买原价游戏数量少于去年。不断上涨的成本促使玩家减少在 Steam 平台上的直接消费，56% 的玩家表示更低的价格是选择其它平台的主要原因。平台优惠和会员奖励对玩家有较强的吸引力，44% 的用户会因此转向 Steam 以外的平台。36% 的用户看重第三方平台允许玩家交易、转售或赠送闲置激活码的灵活性。在仍选择通过 Steam 购买游戏的 31% 用户中，其中 57% 是出于便利性，45% 是为了避免遭遇诈骗或购买到假激活码。近半数用户表示，如果其它平台能提供更低的价格，他们愿意考虑转向这些平台。调查还显示，94% 的用户在购买游戏前都会先到 Steam 查询价格。当游戏没有促销时，仅有 16% 的用户会选择原价购买；29% 会等打折，18% 则会转向第三方商店寻找价格更低的激活码。",
+   "feed_name": "Solidot",
+   "published_at": "2026-12-02T16:49:38+00:00",
+   "fetched_at": "2026-12-02T18:26:18+00:00",
+   "url": "https://www.solidot.org/story?sid=86058"
+  },
+  {
+   "id": 12,
+   "title": "鸿蒙出海加速：华为海外官宣 HarmonyOS 终端设备数突破 1 亿",
+   "summary": "IT之家 12 月 3 日消息，华为官方在海外发布了一条题为《A Road Built Together》的发布会混剪视频。 在视频简介和片尾， 华为面向海外正式官宣 HarmonyOS 终端设备数突破 1 亿 。 据IT之家早些时候报道，华为常务董事、产品投资评审委员会主任、终端 BG 董事长余承东在“鸿蒙生态集体大功连表彰大会”上发表讲话。他表示， 鸿蒙要走向世界，成为源自中国的全球性操作系统生态 。 最新数据显示，鸿蒙生态物联网设备规模现已突破 14.8 亿，搭载 HarmonyOS 5/6/7 的手机、平板和电脑设备数量突破 1.03 亿（截至 2026 年 12 月 2 日）。",
+   "feed_name": "IT之家",
+   "published_at": "2026-12-02T16:15:43+00:00",
+   "fetched_at": "2026-12-02T18:26:17+00:00",
+   "url": "https://www.ithome.com/1/036/049.htm"
+  },
+  {
+   "id": 142,
+   "title": "Photos: A deluge of rain triggers flooding and mudslides in Southern California",
+   "summary": "A slow-moving storm swamped Southern California with several inches of rain on Tuesday, triggering flooding and mudslides.",
+   "feed_name": "NPR",
+   "published_at": "2026-12-02T16:07:21+00:00",
+   "fetched_at": "2026-12-02T18:26:21+00:00",
+   "url": "https://www.npr.org/sections/the-picture-show/2026/12/02/nx-s1-6061788/photos-southern-california-storm"
+  },
+  {
+   "id": 72,
+   "title": "全球暖化让当前超强厄尔尼诺事件的发生频率六倍于工业化前",
+   "summary": "根据发表在《Environmental Research Letters》期刊上的一项研究，全球暖化让当前超强厄尔尼诺事件的发生频率六倍于工业化前，强度也显著加强。研究人员指出，厄尔尼诺现象已存数百万年，但由于人类的活动它们正在加剧。正在发生的厄尔尼诺事件被认为是有记录以来最强的一次，目前还未达到峰值。工业化前的气候下，如此强度的厄尔尼诺事件被认为是两千年一遇。但目前的气候下它正变成约 300 年一遇的事件，且随着地球持续暖化，其发生的可能性也在持续增加。",
+   "feed_name": "Solidot",
+   "published_at": "2026-12-02T15:21:00+00:00",
+   "fetched_at": "2026-12-02T18:26:18+00:00",
+   "url": "https://www.solidot.org/story?sid=86057"
+  },
+  {
+   "id": 112,
+   "title": "The Download: Nvidia’s chip smuggling admission and the noise hurting animals",
+   "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Jensen Huang has admitted Nvidia chips were smuggled into China After repeatedly dismissing claims that Nvidia’s chips were being diverted to China, Jensen Huang yesterday acknowledged for the first time that…",
+   "feed_name": "MIT Technology Review",
+   "published_at": "2026-12-02T13:10:00+00:00",
+   "fetched_at": "2026-12-02T18:26:20+00:00",
+   "url": "https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/"
+  },
+  {
+   "id": 91,
+   "title": "以前修图靠手艺，现在还能靠小艺？",
+   "summary": "带上 AI 摄影搭子小艺，开启一天广州街拍。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "feed_name": "爱范儿",
+   "published_at": "2026-12-02T10:06:36+00:00",
+   "fetched_at": "2026-12-02T18:26:20+00:00",
+   "url": "https://www.ifanr.com/1697741?utm_source=rss&utm_medium=rss&utm_campaign"
+  },
+  {
+   "id": 92,
+   "title": "密码学要完了，你的密码也要完了｜附防范指南",
+   "summary": "对我们来说，改掉简单密码才是正经事 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "feed_name": "爱范儿",
+   "published_at": "2026-12-02T09:52:27+00:00",
+   "fetched_at": "2026-12-02T18:26:20+00:00",
+   "url": "https://www.ifanr.com/1697692?utm_source=rss&utm_medium=rss&utm_campaign"
+  },
+  {
+   "id": 1,
+   "title": "一日一技｜在 Windows 11 上手动启用新版搜索和运行对话框",
+   "summary": "告新版运行对话框和新版搜索即将推送，但如果你不打算等…… 查看全文",
+   "feed_name": "少数派",
+   "published_at": "2026-12-02T09:31:00+00:00",
+   "fetched_at": "2026-12-02T18:26:17+00:00",
+   "url": "https://sspai.com/post/119918"
+  },
+  {
+   "id": 2,
+   "title": "入门到精通：从今天开始成为感冒专家",
+   "summary": "感冒，这个看似微不足道的小病，似乎却成了人类和疾病斗争的缩影。 查看全文",
+   "feed_name": "少数派",
+   "published_at": "2026-12-02T06:55:00+00:00",
+   "fetched_at": "2026-12-02T18:26:17+00:00",
+   "url": "https://sspai.com/post/84574"
+  }
+ ]
+}
