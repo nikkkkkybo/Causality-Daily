@@ -2,130 +2,130 @@
  "day": "2026-12-04",
  "items": [
   {
-   "id": 141,
-   "title": "Supreme Court rules against parent challenging state vaccine laws on religious grounds",
-   "summary": "The court denied a request from a Maine parent for his son to be exempted from state-mandated vaccines.",
-   "feed_name": "NPR",
-   "published_at": "2026-12-03T21:55:01+00:00",
-   "fetched_at": "2026-12-03T22:16:39+00:00",
-   "url": "https://www.npr.org/2026/12/03/nx-s1-6051056/supreme-court-vaccines-maine-childs"
-  },
-  {
-   "id": 121,
-   "title": "macOS 27.3: New \"Accessibility\" Permission Warning Is Beyond Ridiculous",
-   "summary": "Article URL: https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/ Comments URL: https://news.ycombinator.com/item?id=50752861 Points: 11 # Comments: 3",
-   "feed_name": "Hacker News",
-   "published_at": "2026-12-03T21:41:18+00:00",
-   "fetched_at": "2026-12-03T22:16:39+00:00",
-   "url": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/"
-  },
-  {
-   "id": 122,
-   "title": "Redmond WA Police secretly implemented AI mass surveillance",
-   "summary": "Article URL: https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/ Comments URL: https://news.ycombinator.com/item?id=50752383 Points: 80 # Comments: 47",
-   "feed_name": "Hacker News",
-   "published_at": "2026-12-03T20:58:47+00:00",
-   "fetched_at": "2026-12-03T22:16:39+00:00",
-   "url": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/"
-  },
-  {
-   "id": 142,
-   "title": "What we learned from Nvidia CEO Jensen Huang's Senate testimony",
-   "summary": "Huang acknowledged for the first time that Nvidia's advanced AI chips were smuggled to China. His testimony shed new light on his affair with a woman who is allegedly tied to Chinese intelligence.",
-   "feed_name": "NPR",
-   "published_at": "2026-12-03T19:17:02+00:00",
-   "fetched_at": "2026-12-03T22:16:39+00:00",
-   "url": "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony"
-  },
-  {
    "id": 11,
-   "title": "EA《钢铁侠》首支官方预告片发布：游戏官宣已 4 年，计划 2027 年上架",
-   "summary": "IT之家 12 月 4 日消息，EA《钢铁侠》游戏今日凌晨释出首支正式预告。 本作计划 2027 年发售， 将登陆 PS5、Xbox Series X|S 和 PC 平台 。另外，2027 年 1 月 20 日，官方还将发布实机游玩视频，届时则会公布具体玩法。 据IT之家此前报道， 这款《钢铁侠》游戏于 2022 年官宣 ，当时 EA 与漫威娱乐宣布达成多款作品的合作，共同打造动作冒险游戏，《钢铁侠》是其中之一。游戏定位为单人第三人称动作冒险作品。此前流出的画面显示，钢铁侠登上一艘仍在建造中的神盾局航母，并在疑似芝加哥的城市上空飞行。 相关阅读： 《 官宣已 4 年，EA〈钢铁侠〉游戏先导预告已放出 》 《 EA〈钢铁侠〉游戏蓄势待发，有望 2026 年游戏大奖活动上首秀 》 《 EA〈钢铁侠〉游戏泄露后，官方作出回应 》 《 约 1 小时：被取消的 Avalanche〈钢铁侠〉游戏实机画面流出 》",
+   "title": "谷歌搜索引擎接入 Gemini 4 Neon，AI Mode 可手动切换模型",
+   "summary": "IT之家 12 月 4 日消息，谷歌今日宣布，Gemini 4 Neon 模型开始向全球 Google AI Pro 和 Ultra 订阅用户开放，并正式接入谷歌搜索引擎中的 AI Mode（AI 模式）。 IT之家注：符合条件的用户可以在 AI Mode 的模型选择菜单中手动切换至 Gemini 4 Neon，用于处理更复杂、需要多步骤推理的问题。 谷歌表示，Gemini 4 Neon 能够为复杂问题提供快速响应，尤其适合需要理解细微语境、进行多步骤分析的查询。此次更新将该模型的使用场景从 Gemini 应用和开发者平台进一步扩展至谷歌搜索。 据谷歌此前于 11 月 18 日发布的官方介绍，Gemini 4 Neon 定位于复杂编程、分析推理和企业级工作流程，在推理深度与执行效率之间寻求平衡。Gemini 4 系列中，Carbon 侧重处理复杂的长周期任务，Hydrogen 侧重快速执行日常任务，Neon 则主要面向需要较强推理能力、同时注重响应速度的工作场景。 谷歌此前公布的资料显示，Gemini 4 Neon 支持 100 万 Token 上下文窗口，并提供低、中、高和超高四档思",
    "feed_name": "IT之家",
-   "published_at": "2026-12-03T16:39:45+00:00",
-   "fetched_at": "2026-12-03T22:16:34+00:00",
-   "url": "https://www.ithome.com/1/036/673.htm"
-  },
-  {
-   "id": 91,
-   "title": "2026 苹果年度 App 发布：AI 退居幕后，「古法手搓」获大奖",
-   "summary": "AI 退居幕后，好设计依然是主角。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-   "feed_name": "爱范儿",
-   "published_at": "2026-12-03T16:11:51+00:00",
-   "fetched_at": "2026-12-03T22:16:38+00:00",
-   "url": "https://www.ifanr.com/1698237?utm_source=rss&utm_medium=rss&utm_campaign"
+   "published_at": "2026-12-04T11:22:50+00:00",
+   "fetched_at": "2026-12-04T11:39:08+00:00",
+   "url": "https://www.ithome.com/1/037/259.htm"
   },
   {
    "id": 12,
-   "title": "Epic 喜加一：《Strange Antiquities》游戏免费领，探索神秘文物揭开谜团",
-   "summary": "IT之家 12 月 4 日消息，Epic 游戏商城本周免费赠送的游戏为《Strange Antiquities》，玩家现可前往 Epic 游戏商城领取。 IT之家附领取链接： 《Strange Antiquities》 《Strange Antiquities》是一款以 Undermere 为背景的神秘题材游戏。玩家将扮演一名神秘学术士学徒，探索各种神秘文物，辨别具有魔法力量的物品，并帮助当地居民解决问题，逐步揭开小镇隐藏的黑暗谜团。 作为《Strange Horticulture》的续作，《Strange Antiquities》延续了前作的神秘学主题，加入探索和解谜等元素，玩家需要通过调查寻找线索，发现隐藏在小镇中的秘密。",
+   "title": "抖音官方推出 CLI 命令行工具：让 AI 智能体代发作品、替用户评论",
+   "summary": "IT之家 12 月 4 日消息，抖音开放平台 12 月 3 日宣布推出官方命令行工具，开放抖音 CLI、AI 分身 CLI 和兴趣卡 CLI 三项能力。 该 CLI 工具允许用户将抖音账号接入 AI Agent，通过自然语言指令完成作品分析、视频投稿、评论互动等操作。该工具还提供 AI 分身 CLI，支持创建和管理抖音 AI 分身，让 AI 参与账号内容运营。 抖音表示，用户可以按照官方安装指南，将相关工具和 Skill 安装到支持命令行操作的 AI Agent 中，再通过抖音 App 扫描二维码完成账号授权。 目前，官方优先支持 Codex、豆包等 AI Agent 平台，其他支持执行命令行的 Agent 也可以按照开放文档接入。抖音 CLI 目前仅支持个人账号，暂不支持企业号。 根据抖音官方说明，完成授权后，AI Agent 可以读取账号的视频浏览、点赞、收藏、评论等互动记录，以及直播观看记录、关注列表、搜索历史、个人资料和作品内容。用户还可以通过自然语言指令，让 Agent 代为发布视频作品、发表评论和发送消息。 AI 分身 CLI 则支持创建抖音 AI 分身，并通过第三方工具修",
    "feed_name": "IT之家",
-   "published_at": "2026-12-03T16:00:12+00:00",
-   "fetched_at": "2026-12-03T22:16:34+00:00",
-   "url": "https://www.ithome.com/1/036/671.htm"
+   "published_at": "2026-12-04T11:15:21+00:00",
+   "fetched_at": "2026-12-04T11:39:08+00:00",
+   "url": "https://www.ithome.com/1/037/258.htm"
   },
   {
-   "id": 92,
-   "title": "新王 MiniMax M4 突袭！3T，谁说国模掉队了？",
-   "summary": "MiniMax 重回牌桌！ #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-   "feed_name": "爱范儿",
-   "published_at": "2026-12-03T15:43:28+00:00",
-   "fetched_at": "2026-12-03T22:16:38+00:00",
-   "url": "https://www.ifanr.com/1698206?utm_source=rss&utm_medium=rss&utm_campaign"
-  },
-  {
-   "id": 71,
-   "title": "水熊虫如何在无水条件下存活 30 年",
-   "summary": "微生物水熊虫以在极端环境下生存的能力著称，它是已知唯一一种能在太空真空环境生存下来的动物。在缺水或极端温度下，水熊虫能进入被称为 tun 的状态——这是一种假死状态，新陈代谢停滞。在这种状态下，水熊虫能没有水生存数十年。为了解其生存策略，研究人员细致观察了水熊虫负责储存能量、运输养分的储存细胞，分析了细胞的蛋白质组。他们发现，无论细胞处于干燥还是复水状态，其蛋白质水平相近，说明细胞对极端干燥的耐受并不依赖于降解和更换蛋白质。无论含水量如何，储存细胞的膜以及参与水反应的酶均保持一致。成像结果显示，即便在水合状态下，储存细胞也密集排布着细胞膜、蛋白质以及多种此前从未被报道过的结构，其中一种细胞器被研究人员命名为“tardisome”。失水后，细胞排布更为紧密，呈现与玻璃相似的性质。储存细胞中还挤满了负责合成蛋白质的结构——核糖体，其中多数处于休眠状态。干燥条件下，所有核糖体停止工作，不再生成任何蛋白质；研究人员补水后，一小部分核糖体重新激活、恢复运转，其余仍保持惰性。",
-   "feed_name": "Solidot",
-   "published_at": "2026-12-03T14:16:25+00:00",
-   "fetched_at": "2026-12-03T22:16:37+00:00",
-   "url": "https://www.solidot.org/story?sid=86071"
+   "id": 141,
+   "title": "Frozen bits of bats could harbor hints about the next spillover virus",
+   "summary": "How do you find the next virus that might spillover from animals to humans? Fieldwork is essential. But what about digging into museum collections of frozen animal parts?",
+   "feed_name": "NPR",
+   "published_at": "2026-12-04T10:58:32+00:00",
+   "fetched_at": "2026-12-04T11:39:11+00:00",
+   "url": "https://www.npr.org/2026/12/04/nx-s1-6062460/coronavirus-covid-bats-frozen"
   },
   {
    "id": 1,
-   "title": "又一年 App Store Awards 年度应用揭晓，我们和获奖开发者聊了聊",
-   "summary": "又到年末，一年一度的2026年AppStoreAwards年度应用大奖如期而至。今年，中国大陆地区的AppStore编辑从19款入围作品中选出了五款，四个app奖项分属iPhone、iPad、Mac和 ... 查看全文",
+   "title": "本周看什么 | 最近值得一看的 9 部作品",
+   "summary": "☕️TL;DR近期佳作推荐：[电影]辩护倒数、[法剧]保罗、[动画]愚者之夜、[电影]每时每刻、[纪录片]泰森、[纪录片]马修·派瑞：老友最后的传记、🔦[纪录片]守护解放西·传承季、[真人秀]只是异性 ... 查看全文",
    "feed_name": "少数派",
-   "published_at": "2026-12-03T14:05:35+00:00",
-   "fetched_at": "2026-12-03T22:16:34+00:00",
-   "url": "https://sspai.com/post/119984"
+   "published_at": "2026-12-04T10:39:05+00:00",
+   "fetched_at": "2026-12-04T11:39:07+00:00",
+   "url": "https://sspai.com/post/120038"
   },
   {
-   "id": 72,
-   "title": "DARPA 测试轨道装配和制造",
-   "summary": "上周末发射的 Northrop Grumman CRS-25 商业补给任务搭载了 DARPA 资助的一项化学实验，旨在验证在太空中制造材料的可行性。任务名称是 Novel Orbital and Moon Manufacturing, Materials and Mass-efficient Design，缩写 NOM4D。项目的核心目标是实现太空超大型结构的建造。所谓超大型结构指的是长度超过 100 米。要建造此类结构，要么采用折叠方式，要么进行多次发射；但两种方案都受到火箭整流罩尺寸的限制。DARPA 于 五年前启动了 NOM4D 项目，旨在为太空中的材料加工、制造和设计提供概念验证。迄今 DARPA 在 NOM4D 项目上投入了 3900 万美元。参与项目的两个团队分别来自加州理工和伊利诺伊大学厄巴纳-香槟分校（UIUC）。此次发射的就是 UIUC 的管材制造演示。在轨道上制造管材然后组装成桁架结构。",
+   "id": 71,
+   "title": "世界最大野生动物通道在加州启用",
+   "summary": "世界最大的野生动物通道周三在加州 Agoura 山启用。该通道为动物提供了一条跨越了 101 公路（U.S. Highway 101）的安全通道，101 公路日均车流量约 30 万辆，经常发生与野生动物相关的车祸。这条耗资 1.14 亿美元的 Wallis Annenberg 野生动物通道全长 380 米，横跨两条公路，旨在保护面临威胁的美洲狮，使其免受与汽车发生碰撞的伤害，防止因栖息地割裂导致的基因隔离——基因隔离可能最终导致该物种在当地灭绝。野生动物通道以已故慈善家 Wallis Annenberg 的名字命名，她的基金会捐赠了 2500 万美元，知名演员 Leonardo DiCaprio 也是项目的早期捐赠者。",
    "feed_name": "Solidot",
-   "published_at": "2026-12-03T14:00:58+00:00",
-   "fetched_at": "2026-12-03T22:16:37+00:00",
-   "url": "https://www.solidot.org/story?sid=86070"
+   "published_at": "2026-12-04T10:17:02+00:00",
+   "fetched_at": "2026-12-04T11:39:09+00:00",
+   "url": "https://www.solidot.org/story?sid=86078"
   },
   {
    "id": 111,
-   "title": "Rethinking governance for AI at scale",
-   "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect to find them. That kind of frictionless experience starts at the blueprint…",
+   "title": "Here’s how AI is hijacking the drug industry from the inside",
+   "summary": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, Anthropic, the frontier AI lab that went public in history’s largest stock offering, seems to be making a similar statement to the drug industry. Its CEO, Dario…",
    "feed_name": "MIT Technology Review",
-   "published_at": "2026-12-03T14:00:00+00:00",
-   "fetched_at": "2026-12-03T22:16:38+00:00",
-   "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/"
+   "published_at": "2026-12-04T10:00:00+00:00",
+   "fetched_at": "2026-12-04T11:39:10+00:00",
+   "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/"
   },
   {
    "id": 112,
-   "title": "Building for two complementary modes of AI work",
-   "summary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance and AI autonomy. Consider,…",
+   "title": "Air-breathing engines are in a race for the lowest Earth orbits",
+   "summary": "An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s atmosphere. Multiple teams are working on technology that will allow satellites to remain in this orbit for an extended period, using a novel propulsion system that can scoop up Earth’s wispy atmosphere and use it…",
    "feed_name": "MIT Technology Review",
-   "published_at": "2026-12-03T14:00:00+00:00",
-   "fetched_at": "2026-12-03T22:16:38+00:00",
-   "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/"
+   "published_at": "2026-12-04T10:00:00+00:00",
+   "fetched_at": "2026-12-04T11:39:10+00:00",
+   "url": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/"
+  },
+  {
+   "id": 142,
+   "title": "What has an AI company done now?! The quiz has the answer",
+   "summary": "Plus: deaths, airports, baseball and more!",
+   "feed_name": "NPR",
+   "published_at": "2026-12-04T10:00:00+00:00",
+   "fetched_at": "2026-12-04T11:39:11+00:00",
+   "url": "https://www.npr.org/2026/12/04/g-s1-156673/pedro-pascal-pantone-anthropic-baseball-caine-buffett-news-quiz"
+  },
+  {
+   "id": 121,
+   "title": "An OS with no threads: The Actor Model",
+   "summary": "Article URL: https://www.timdbg.com/posts/dbgos-actor-model/ Comments URL: https://news.ycombinator.com/item?id=50758542 Points: 48 # Comments: 11",
+   "feed_name": "Hacker News",
+   "published_at": "2026-12-04T09:34:13+00:00",
+   "fetched_at": "2026-12-04T11:39:11+00:00",
+   "url": "https://www.timdbg.com/posts/dbgos-actor-model/"
+  },
+  {
+   "id": 72,
+   "title": "亚马逊限制销售 AI 玩具",
+   "summary": "在多项调查发现 AI 玩具会向儿童提供危险或性暗示信息之后，亚马逊宣布 AI 儿童玩具在其平台上架前需通过 一个旨在增强安全性的预审批要求。AI 玩具商家必须先提供证据证明该玩具：(1)符合相关隐私保护法律和适合儿童年龄的设计规范，（2）具备儿童安全与隐私保护功能，如专为儿童设计的内容过滤机制、允许对儿童的活动、限制及内容进行管控的家长控制功能，以及允许家长审核和删除其子女个人数据的功能。亚马逊表示新政策适用于面向 14 岁以下儿童、利用生成式 AI 根据儿童的语音、文字、绘画、照片或手势，生成全新的、非重复性响应或内容的产品。",
+   "feed_name": "Solidot",
+   "published_at": "2026-12-04T09:31:26+00:00",
+   "fetched_at": "2026-12-04T11:39:09+00:00",
+   "url": "https://www.solidot.org/story?sid=86077"
+  },
+  {
+   "id": 122,
+   "title": "How I almost found the eMudhra d=4 Private Key",
+   "summary": "Article URL: https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html Comments URL: https://news.ycombinator.com/item?id=50758376 Points: 104 # Comments: 23",
+   "feed_name": "Hacker News",
+   "published_at": "2026-12-04T09:15:31+00:00",
+   "fetched_at": "2026-12-04T11:39:11+00:00",
+   "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html"
+  },
+  {
+   "id": 91,
+   "title": "AI 已经能「开盒」所有人",
+   "summary": "AI 已经不知不觉中，改变了人类社会里太多的规则 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "feed_name": "爱范儿",
+   "published_at": "2026-12-04T08:48:03+00:00",
+   "fetched_at": "2026-12-04T11:39:10+00:00",
+   "url": "https://www.ifanr.com/1698594?utm_source=rss&utm_medium=rss&utm_campaign"
+  },
+  {
+   "id": 92,
+   "title": "2026 数码趋势盘点：消费电子的黄金时代结束了",
+   "summary": "好日子真的会过去 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "feed_name": "爱范儿",
+   "published_at": "2026-12-04T07:05:30+00:00",
+   "fetched_at": "2026-12-04T11:39:10+00:00",
+   "url": "https://www.ifanr.com/1698489?utm_source=rss&utm_medium=rss&utm_campaign"
   },
   {
    "id": 2,
-   "title": "新玩意 257｜少数派的编辑们最近买了啥？",
-   "summary": "编注：很多读者都会好奇少数派的编辑们到底平时都「买了啥」。我们希望通过「编辑部的新玩意」介绍编辑部成员们最近在用的新奇产品，让他们自己来谈谈这些新玩意的使用体验究竟如何。内容声明：《新玩意》栏目如含有 ... 查看全文",
+   "title": "怀旧手记｜惠普 OmniBook 900B：1999 年的美系轻薄笔记本",
+   "summary": "为什么绝大部分人，包括我对于惠普早期的笔记本印象几乎都是 Evo、NX、NC 呢？惠普自家的 OmniBook 系列在「千禧年」之后哪去了？ 查看全文",
    "feed_name": "少数派",
-   "published_at": "2026-12-03T12:14:00+00:00",
-   "fetched_at": "2026-12-03T22:16:34+00:00",
-   "url": "https://sspai.com/post/119988"
+   "published_at": "2026-12-04T06:48:59+00:00",
+   "fetched_at": "2026-12-04T11:39:07+00:00",
+   "url": "https://sspai.com/post/119145"
   }
  ]
 }
