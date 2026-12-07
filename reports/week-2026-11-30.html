@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>本周事报 · 2026-12-06</title>
+<style>
+:root { --paper:#f6f2ea; --ink:#1b1a17; --soft:#4a463e; --muted:#8a8376;
+  --line:#d8d0c0; --red:#9e3b2e; }
+* { box-sizing:border-box; }
+body { margin:0; background:radial-gradient(1200px 600px at 10% -10%, #fbf8f2, transparent 60%), var(--paper);
+  color:var(--ink); font:16px/1.8 "Songti SC","Noto Serif SC",Georgia,serif; }
+.page { max-width:1040px; margin:0 auto; padding:52px 30px 70px; }
+.masthead { display:flex; align-items:flex-end; justify-content:space-between; gap:20px;
+  border-bottom:1px solid var(--ink); padding-bottom:16px; }
+.kicker { font-size:12px; letter-spacing:.26em; color:var(--red); margin-bottom:8px; }
+h1 { margin:0; font-size:42px; letter-spacing:.06em; }
+.date { color:var(--muted); font-size:13px; letter-spacing:.14em; margin-top:8px; }
+.seal { width:52px; height:52px; border:1.5px solid var(--red); color:var(--red);
+  display:grid; place-items:center; font-size:14px; letter-spacing:.18em;
+  writing-mode:vertical-rl; text-orientation:upright; }
+.thesis { margin:30px 0 6px; font-size:20px; line-height:1.8; }
+.lede { color:var(--soft); font-size:13.5px; margin:0 0 28px; }
+.bearing-block { margin:26px 0 30px; border-top:1px solid var(--line); border-bottom:1px solid var(--line); padding:16px 0 6px; }
+.bearing-block h2 { margin:0 0 10px; font-size:20px; letter-spacing:.08em; color:var(--red); }
+.bearing-block .bearing { padding:12px 0 14px; border-top:1px dotted var(--line); }
+.bearing-block .bearing-head { display:flex; justify-content:space-between; gap:12px; align-items:baseline; }
+.bearing-block .no { color:var(--red); font-size:12px; letter-spacing:.12em; }
+.bearing-block .tag, .bearing-block .path, .bearing-block .meta { color:var(--muted); font-size:12px; }
+.bearing-block .carrier { margin:6px 0 2px; font-size:18px; }
+.bearing-block .action { margin:8px 0; }
+.chain { margin:36px 0 0; }
+.chain-head { display:flex; align-items:baseline; gap:12px; border-top:1px solid var(--line); padding-top:16px; }
+.chain-no { font-size:12px; letter-spacing:.28em; color:var(--red); }
+.chain-title { margin:0; font-size:25px; letter-spacing:.05em; }
+.strength { margin-left:auto; font-size:12px; letter-spacing:.12em; color:var(--muted); }
+.spread { display:grid; grid-template-columns:minmax(0,1fr) 40px minmax(0,1fr); margin-top:18px; }
+.cause,.effect { padding:0 2px; }
+.axis { position:relative; display:flex; justify-content:center; }
+.axis::before { content:""; position:absolute; top:6px; bottom:6px; width:1px;
+  background:linear-gradient(var(--line), var(--soft), var(--line)); opacity:.5; }
+.axis .dot { width:7px; height:7px; border-radius:50%; background:var(--red); margin-top:40px;
+  position:relative; z-index:1; box-shadow:0 0 0 5px var(--paper); }
+.col-head { font-size:12.5px; letter-spacing:.2em; color:var(--muted); margin:0 0 10px; }
+.col-head b { color:var(--ink); letter-spacing:.08em; }
+.signal { margin:0 0 14px; }
+.signal .t { font-size:16px; line-height:1.65; margin:0; }
+.signal .src { margin:4px 0 0; font-size:12px; color:var(--muted); }
+.signal .src a { color:var(--muted); text-decoration:none; border-bottom:1px dotted var(--muted); }
+.signal .src a:hover { color:var(--red); border-color:var(--red); }
+.effect ul { list-style:none; margin:0; padding:0; }
+.effect li { position:relative; padding-left:1.1em; margin:0 0 10px; font-size:15.5px; }
+.effect li::before { content:"—"; position:absolute; left:0; color:#b8604f; }
+.reasoning { margin:16px 0 0; padding:14px 16px; border:1px solid var(--line); background:rgba(255,255,255,.3); }
+.reasoning .label { margin:0 0 6px; font-size:12px; letter-spacing:.22em; color:var(--red); }
+.reasoning p { margin:0 0 6px; font-size:14px; color:var(--soft); }
+.reasoning .doubt { color:var(--muted); font-size:12.5px; }
+.algorithm { margin-top:44px; border-top:1px solid var(--ink); padding-top:18px; }
+.algorithm h2 { font-size:20px; margin:0 0 8px; letter-spacing:.06em; }
+.algorithm p { margin:0 0 6px; color:var(--soft); font-size:13.5px; }
+.algorithm .muted { color:var(--muted); font-size:12.5px; }
+.sources { margin-top:30px; border-top:1px solid var(--line); padding-top:16px; }
+.sources h2 { font-size:19px; margin:0 0 10px; letter-spacing:.05em; }
+.sources ul { list-style:none; margin:0; padding:0; }
+.sources li { display:flex; justify-content:space-between; gap:14px; padding:7px 0;
+  border-bottom:1px dashed var(--line); font-size:13px; }
+.sources .src-title { color:var(--ink); }
+.sources .src-meta { color:var(--muted); white-space:nowrap; font-size:12px; }
+.sources a { color:var(--muted); text-decoration:none; border-bottom:1px dotted var(--muted); }
+.foot { margin-top:34px; padding-top:12px; border-top:1px solid var(--line);
+  color:var(--muted); font-size:12px; display:flex; justify-content:space-between; gap:16px; }
+@media (max-width:760px) {
+  .page { padding:32px 18px 54px; }
+  h1 { font-size:32px; }
+  .spread { grid-template-columns:1fr; }
+  .axis { display:none; }
+  .effect { margin-top:16px; }
+  .foot { flex-direction:column; }
+}
+</style></head><body><div class="page">
+<header class="masthead">
+  <div>
+    <div class="kicker">本周事报 · 周报</div>
+    <h1>本周事报</h1>
+    <div class="date">2026-11-30 ~ 2026-12-06 · 77 条信号 · 取 3 条链</div>
+  </div>
+  <div class="seal" aria-hidden="true">事报</div>
+</header>
+<p class="thesis">本周真正的共同信号是AI能力正从模型层向应用层与基础设施层同时下沉，并开始触发监管与安全层面的连锁反应，而非单一产品发布。</p>
+<p class="lede">本周由日报汇总；因与果摆在下面，链路完整写出。周报不读你的档案，这是通线版本。</p>
+
+
+<section class="chain">
+  <div class="chain-head">
+    <span class="chain-no">链一</span>
+    <h2 class="chain-title">AI效率与安全并进</h2>
+    <span class="strength">中 · 二次整理</span>
+  </div>
+  <div class="spread">
+    <div class="cause">
+      <p class="col-head"><b>因</b>　今天出现的信号</p>
+      <div class="signal"><p class="t">研究人员称在不改变输出结果的前提下，将AI文本生成速度最高提升至7.5倍。</p><p class="src">Hacker News · 2026-11-30T01:08 · <a href="https://arxiv.org/abs/2611.33896" target="_blank" rel="noopener noreferrer">原文</a></p></div><div class="signal"><p class="t">英伟达宣布Nemotron 4 Super开源模型将于2027年初上线，编程、数学和多语言基准的Token吞吐量最高提升5倍，面向长时间运行的企业级AI Agent。</p><p class="src">IT之家 · 2026-12-06T03:59 · <a href="https://www.ithome.com/1/037/622.htm" target="_blank" rel="noopener noreferrer">原文</a></p></div><div class="signal"><p class="t">Anthropic称其内部模型在基于格的后量子算法ML-KEM和ML-DSA中发现弱点，对现有安全系统不构成实际威胁，但动摇了对基于格算法的长期信心。</p><p class="src">Solidot · 2026-12-05T14:02 · <a href="https://www.solidot.org/story?sid=86088" target="_blank" rel="noopener noreferrer">原文</a></p></div>
+    </div>
+    <div class="axis"><span class="dot"></span></div>
+    <div class="effect">
+      <p class="col-head"><b>果</b>　我由此推断</p>
+      <ul><li>推理效率的提升可能降低企业部署AI Agent的单位成本，推动Agent从实验走向常态运行。</li><li>后量子加密的长期信心受扰动，可能促使安全领域重新评估迁移节奏与算法多样性。</li><li>效率与安全两条线并行，AI能力扩张的同时，底层信任假设正被主动检验。</li></ul>
+    </div>
+  </div>
+  <div class="reasoning">
+    <p class="label">我的链路</p>
+    <p>三条信号分别指向AI推理效率、企业级Agent部署和后量子安全，共同勾勒出AI能力下沉过程中效率与信任的双重议题，属于启发式关联。</p>
+    <p class="doubt">可能看错：速度提升的实测条件与后量子弱点的实际影响范围均不明确，可能被高估或低估。 本条基于 3 条信号、未核验。</p>
+  </div>
+</section>
+<section class="chain">
+  <div class="chain-head">
+    <span class="chain-no">链二</span>
+    <h2 class="chain-title">平台数据规则收紧</h2>
+    <span class="strength">中 · 二次整理</span>
+  </div>
+  <div class="spread">
+    <div class="cause">
+      <p class="col-head"><b>因</b>　今天出现的信号</p>
+      <div class="signal"><p class="t">《山东省数据条例》12月1日施行，要求网络平台保证自动化决策透明，不得利用数据与算法对用户实施不合理差别待遇，并限制过度收集个人信息。</p><p class="src">IT之家 · 2026-12-06T03:59 · <a href="https://www.ithome.com/1/037/620.htm" target="_blank" rel="noopener noreferrer">原文</a></p></div><div class="signal"><p class="t">亚马逊透露AI驱动的字处理Quick Docs和电子表格Quick Sheets，由AI智能体辅助开发，计划在线发布并与惠普合作推出原生版本。</p><p class="src">Solidot · 2026-12-05T13:30 · <a href="https://www.solidot.org/story?sid=86087" target="_blank" rel="noopener noreferrer">原文</a></p></div>
+    </div>
+    <div class="axis"><span class="dot"></span></div>
+    <div class="effect">
+      <p class="col-head"><b>果</b>　我由此推断</p>
+      <ul><li>地方数据条例对算法歧视的禁止，可能增加平台在推荐与定价环节的合规成本。</li><li>AI原生办公工具入场，可能加剧企业软件竞争，但数据使用边界将受更细规则约束。</li><li>监管收紧与AI工具扩张并行，平台需在效率与合规之间重新平衡。</li></ul>
+    </div>
+  </div>
+  <div class="reasoning">
+    <p class="label">我的链路</p>
+    <p>一边是地方数据条例对算法差别待遇的禁止，一边是AI原生办公工具扩张，两者共同指向平台数据使用规则正在被重新划定，属于启发式并置。</p>
+    <p class="doubt">可能看错：条例执行力度与AI办公工具的实际市场影响均不确定，关联可能偏弱。 本条基于 2 条信号、未核验。</p>
+  </div>
+</section>
+<section class="chain">
+  <div class="chain-head">
+    <span class="chain-no">链三</span>
+    <h2 class="chain-title">实时语音交互提速</h2>
+    <span class="strength">弱 · 二次整理</span>
+  </div>
+  <div class="spread">
+    <div class="cause">
+      <p class="col-head"><b>因</b>　今天出现的信号</p>
+      <div class="signal"><p class="t">谷歌发布Gemini 4 Live与Gemini 4 Live Translate，首音频输出速度提升3倍以上，初始延迟从1秒以上压缩至0.39秒，并新增2000+预设语音。</p><p class="src">IT之家 · 2026-12-06T03:59 · <a href="https://www.ithome.com/1/037/622.htm" target="_blank" rel="noopener noreferrer">原文</a></p></div><div class="signal"><p class="t">NPR报道AI正在进入圣诞老人电话业务，一位经营者面临AI能否以更低成本替代人工的疑问。</p><p class="src">NPR · 2026-12-06T00:28 · <a href="https://www.npr.org/2026/12/05/nx-s1-6066541/trump-renames-2-california-landmarks-in-honor-of-john-wayne-after-airport-name-change" target="_blank" rel="noopener noreferrer">原文</a></p></div>
+    </div>
+    <div class="axis"><span class="dot"></span></div>
+    <div class="effect">
+      <p class="col-head"><b>果</b>　我由此推断</p>
+      <ul><li>实时语音延迟大幅下降，可能使语音Agent在客服、翻译等场景更接近真人对话体验。</li><li>低成本AI语音替代人工电话服务的趋势，可能对依赖声音服务的小型经营者形成压力。</li><li>语音交互的体验门槛降低，但情感与信任层面的替代边界仍不清晰。</li></ul>
+    </div>
+  </div>
+  <div class="reasoning">
+    <p class="label">我的链路</p>
+    <p>两条信号分别从技术延迟下降和人工语音服务被替代的角度，指向实时语音AI的落地加速，属于弱关联的启发式观察。</p>
+    <p class="doubt">可能看错：圣诞老人电话案例样本极小，与Gemini 4 Live的技术进展之间没有直接因果，关联可能牵强。 本条基于 2 条信号、未核验。</p>
+  </div>
+</section>
+<section class="sources"><h2>本周信号清单（保留出处）</h2><ul><li><span class="src-title">曝荣耀 700 系列手机首销三天销量约 13.4 万台，属今年安卓线下中端品类表现最好</span><span class="src-meta">IT之家 · 2026-11-30T04:05 · <a href="https://www.ithome.com/1/034/376.htm" target="_blank" rel="noopener noreferrer">原文</a></span></li><li><span class="src-title">《山东省数据条例》明起施行：要求网络平台禁止算法歧视，不得“大数据杀熟”</span><span class="src-meta">IT之家 · 2026-11-30T03:54 · <a href="https://www.ithome.com/1/034/369.htm" target="_blank" rel="noopener noreferrer">原文</a></span></li><li><span class="src-title">思维导图：要自己「画」，不要「读」别人的</span><span class="src-meta">少数派 · 2026-11-30T03:13 · <a href="https://sspai.com/post/119533" target="_blank" rel="noopener noreferrer">原文</a></span></li><li><span class="src-title">Lessons from Charlie Munger&#x27;s Harvard School Commencement Speech</span><span class="src-meta">Hacker News · 2026-11-30T01:40 · <a href="https://www.umr.io/blog/charlie-munger-harvard-speech" target="_blank" rel="noopener noreferrer">原文</a></span></li><li><span class="src-title">Researchers make AI text generation up to 7.5x faster without changing output</span><span class="src-meta">Hacker News · 2026-11-30T01:08 · <a href="https://arxiv.org/abs/2611.33896" target="_blank" rel="noopener noreferrer">原文</a></span></li><li><span class="src-title">早报｜iOS 27.3测试版收紧Siri AI额度/曝SpaceX与特斯拉接近达成合并协议/张朝阳：庆幸搜狐没做大模型</span><span class="src-meta">爱范儿 · 2026-11-30T00:32 · <a href="https://www.ifanr.com/1696099?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign" target="_blank" rel="noopener noreferrer">原文</a></span></li><li><span class="src-title">派早报：Anthropic 否认 Claude 故意破坏行为</span><span class="src-meta">少数派 · 2026-11-29T23:29 · <a href="https://sspai.com/post/119766" target="_blank" rel="noopener noreferrer">原文</a></span></li><li><span class="src-title">Spain&#x27;s conservative party wins, but will need far-right to govern</span><span class="src-meta">NPR · 2026-11-29T22:23 · <a href="https://www.npr.org/2026/11/29/nx-s1-6054932/spains-far-right-to-form-a-coalition-with-conservatives" target="_blank" rel="noopener noreferrer">原文</a></span></li><li><span class="src-title">Storms expected to affect travel for some as millions head home after Thanksgiving</span><span class="src-meta">NPR · 2026-11-29T18:18 · <a href="https://www.npr.org/2026/11/29/nx-s1-6057169/storms-post-thanksgiving-holiday-travel-weather" target="_blank" rel="noopener noreferrer">原文</a></span></li><li><span class="src-title">天文学家在月球表面下发现巨大隧道证据</span><span class="src-meta">Solidot · 2026-11-29T12:44 · <a href="https://www.solidot.org/story?sid=86022" target="_blank" rel="noopener noreferrer">原文</a></span></li><li><span class="src-title">逾半数 WordPress 网站运行的 PHP 版本已结束支持或即将结束支持</span><span class="src-meta">Solidot · 2026-11-29T12:00 · <a href="https://www.solidot.org/story?sid=86021" target="_blank" rel="noopener noreferrer">原文</a></span></li><li><span class="src-title">24.98 万元起，2027 款坦克 400 上市，硬派越野车也开始卷 AI 了丨广州车展</span><span class="src-meta">爱范儿 · 2026-11-28T15:09 · <a href="https://www.ifanr.com/1696077?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign" target="_blank" rel="noopener noreferrer">原文</a></span></li><li><span class="src-title">Raising the stakes for enterprise networks with AI modernization</span><span class="src-meta">MIT Technology Review · 2026-12-01T12:00 · <a href="https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/" target="_blank" rel="noopener noreferrer">原文</a></span></li><li><span class="src-title">英伟达发布 Nemotron 4 Super 开源模型：吞吐量最高提升 5 倍，2027 年初上线</span><span class="src-meta">IT之家 · 2026-12-01T11:50 · <a href="https://www.ithome.com/1/035/306.htm" target="_blank" rel="noopener noreferrer">原文</a></span></li><li><span class="src-title">Baggins End</span><span class="src-meta">Hacker News · 2026-12-01T11:48 · <a href="https://www.bagginsend.net/" target="_blank" rel="noopener noreferrer">原文</a></span></li><li><span class="src-title">阿维塔 11 月交付 7137 辆，07L Max 纯电版大定破万</span><span class="src-meta">IT之家 · 2026-12-01T11:39 · <a href="https://www.ithome.com/1/035/304.htm" target="_blank" rel="noopener noreferrer">原文</a></span></li><li><span class="src-title">AI is coming for Santa&#x27;s job. How much is a human ho-ho-ho really worth?</span><span class="src-meta">NPR · 2026-12-01T11:30 · <a href="https://www.npr.org/sections/planet-money/2026/12/01/g-s1-155890/ai-is-coming-for-santas-job-how-much-is-a-human-ho-ho-ho-really-worth" target="_blank" rel="noopener noreferrer">原文</a></span></li><li><span class="src-title">Show HN: A GUI for polishing the text your coding agent writes</span><span class="src-meta">Hacker News · 2026-12-01T11:29 · <a href="https://draftmux.raine.dev/" target="_blank" rel="noopener noreferrer">原文</a></span></li><li><span class="src-title">实测 LibTV APP：把「无限画布」装进口袋，随时随地都能开始创作</span><span class="src-meta">爱范儿 · 2026-12-01T10:54 · <a href="https://www.ifanr.com/1697071?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign" target="_blank" rel="noopener noreferrer">原文</a></span></li><li><span class="src-title">U.N. says it believes Israel may have committed crimes against humanity in Lebanon</span><span class="src-meta">NPR · 2026-12-01T10:38 · <a href="https://www.npr.org/2026/12/01/g-s1-156302/un-report-israel-lebanon" target="_blank" rel="noopener noreferrer">原文</a></span></li><li><span class="src-title">Anthropic’s bombshell cryptography breakthrough is kind of fine, actually</span><span class="src-meta">MIT Technology Review · 2026-12-01T10:25 · <a href="https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/" target="_blank" rel="noopener noreferrer">原文</a></span></li><li><span class="src-title">Anthropic 模型在基于格的后量子算法中发现弱点</span><span class="src-meta">Solidot · 2026-12-01T09:58 · <a href="https://www.solidot.org/story?sid=86040" target="_blank" rel="noopener noreferrer">原文</a></span></li><li><span class="src-title">后 AI 时代，创造力即生产力</span><span class="src-meta">爱范儿 · 2026-12-01T09:08 · <a href="https://www.ifanr.com/1697035?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign" target="_blank" rel="noopener noreferrer">原文</a></span></li><li><span class="src-title">社区速递 168｜PITAKA 手机壳、苹果年度打分与双十一退烧</span><span class="src-meta">少数派 · 2026-12-01T09:08 · <a href="https://sspai.com/post/119862" target="_blank" rel="noopener noreferrer">原文</a></span></li><li><span class="src-title">亚马逊透露 AI 驱动的字处理和电子表格应用挑战微软</span><span class="src-meta">Solidot · 2026-12-01T08:58 · <a href="https://www.solidot.org/story?sid=86038" target="_blank" rel="noopener noreferrer">原文</a></span></li><li><span class="src-title">往返日本数次，这是我的东京购物地图</span><span class="src-meta">少数派 · 2026-12-01T07:00 · <a href="https://sspai.com/post/119848" target="_blank" rel="noopener noreferrer">原文</a></span></li><li><span class="src-title">Kagi Us-East4 Outage</span><span class="src-meta">Hacker News · 2026-12-02T18:17 · <a href="https://status.kagi.com/cmx6g51q90c2t1bp7gdhw9x95" target="_blank" rel="noopener noreferrer">原文</a></span></li><li><span class="src-title">Subminute CI</span><span class="src-meta">Hacker News · 2026-12-02T17:54 · <a href="https://engineering.moab.com/posts/subminute-ci/" target="_blank" rel="noopener noreferrer">原文</a></span></li><li><span class="src-title">谷歌发布 Gemini 4 Live / Translate 模型：延迟大降，新增 2000+ 预设语音</span><span class="src-meta">IT之家 · 2026-12-02T17:16 · <a href="https://www.ithome.com/1/036/051.htm" target="_blank" rel="noopener noreferrer">原文</a></span></li><li><span class="src-title">&#x27;The Havana Syndrome&#x27; authors detail mysterious attacks on U.S. diplomats and spies</span><span class="src-meta">NPR · 2026-12-02T17:16 · <a href="https://www.npr.org/2026/12/02/nx-s1-6054029/the-havana-syndrome-authors-detail-mysterious-attacks-on-u-s-diplomats-and-spies" target="_blank" rel="noopener noreferrer">原文</a></span></li><li><span class="src-title">How renewables can work together for cheaper power</span><span class="src-meta">MIT Technology Review · 2026-12-02T17:01 · <a href="https://www.technologyreview.com/2026/12/02/1150434/wind-and-solar-combo/" target="_blank" rel="noopener noreferrer">原文</a></span></li><li><span class="src-title">玩家在 Steam 上减少原价购买游戏</span><span class="src-meta">Solidot · 2026-12-02T16:49 · <a href="https://www.solidot.org/story?sid=86058" target="_blank" rel="noopener noreferrer">原文</a></span></li><li><span class="src-title">鸿蒙出海加速：华为海外官宣 HarmonyOS 终端设备数突破 1 亿</span><span class="src-meta">IT之家 · 2026-12-02T16:15 · <a href="https://www.ithome.com/1/036/049.htm" target="_blank" rel="noopener noreferrer">原文</a></span></li><li><span class="src-title">Photos: A deluge of rain triggers flooding and mudslides in Southern California</span><span class="src-meta">NPR · 2026-12-02T16:07 · <a href="https://www.npr.org/sections/the-picture-show/2026/12/02/nx-s1-6061788/photos-southern-california-storm" target="_blank" rel="noopener noreferrer">原文</a></span></li><li><span class="src-title">全球暖化让当前超强厄尔尼诺事件的发生频率六倍于工业化前</span><span class="src-meta">Solidot · 2026-12-02T15:21 · <a href="https://www.solidot.org/story?sid=86057" target="_blank" rel="noopener noreferrer">原文</a></span></li><li><span class="src-title">The Download: Nvidia’s chip smuggling admission and the noise hurting animals</span><span class="src-meta">MIT Technology Review · 2026-12-02T13:10 · <a href="https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/" target="_blank" rel="noopener noreferrer">原文</a></span></li><li><span class="src-title">以前修图靠手艺，现在还能靠小艺？</span><span class="src-meta">爱范儿 · 2026-12-02T10:06 · <a href="https://www.ifanr.com/1697741?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign" target="_blank" rel="noopener noreferrer">原文</a></span></li><li><span class="src-title">密码学要完了，你的密码也要完了｜附防范指南</span><span class="src-meta">爱范儿 · 2026-12-02T09:52 · <a href="https://www.ifanr.com/1697692?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign" target="_blank" rel="noopener noreferrer">原文</a></span></li><li><span class="src-title">一日一技｜在 Windows 11 上手动启用新版搜索和运行对话框</span><span class="src-meta">少数派 · 2026-12-02T09:31 · <a href="https://sspai.com/post/119918" target="_blank" rel="noopener noreferrer">原文</a></span></li><li><span class="src-title">入门到精通：从今天开始成为感冒专家</span><span class="src-meta">少数派 · 2026-12-02T06:55 · <a href="https://sspai.com/post/84574" target="_blank" rel="noopener noreferrer">原文</a></span></li><li><span class="src-title">谷歌搜索引擎接入 Gemini 4 Neon，AI Mode 可手动切换模型</span><span class="src-meta">IT之家 · 2026-12-04T11:22 · <a href="https://www.ithome.com/1/037/259.htm" target="_blank" rel="noopener noreferrer">原文</a></span></li><li><span class="src-title">抖音官方推出 CLI 命令行工具：让 AI 智能体代发作品、替用户评论</span><span class="src-meta">IT之家 · 2026-12-04T11:15 · <a href="https://www.ithome.com/1/037/258.htm" target="_blank" rel="noopener noreferrer">原文</a></span></li><li><span class="src-title">Frozen bits of bats could harbor hints about the next spillover virus</span><span class="src-meta">NPR · 2026-12-04T10:58 · <a href="https://www.npr.org/2026/12/04/nx-s1-6062460/coronavirus-covid-bats-frozen" target="_blank" rel="noopener noreferrer">原文</a></span></li><li><span class="src-title">本周看什么 | 最近值得一看的 9 部作品</span><span class="src-meta">少数派 · 2026-12-04T10:39 · <a href="https://sspai.com/post/120038" target="_blank" rel="noopener noreferrer">原文</a></span></li><li><span class="src-title">世界最大野生动物通道在加州启用</span><span class="src-meta">Solidot · 2026-12-04T10:17 · <a href="https://www.solidot.org/story?sid=86078" target="_blank" rel="noopener noreferrer">原文</a></span></li><li><span class="src-title">Here’s how AI is hijacking the drug industry from the inside</span><span class="src-meta">MIT Technology Review · 2026-12-04T10:00 · <a href="https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/" target="_blank" rel="noopener noreferrer">原文</a></span></li><li><span class="src-title">Air-breathing engines are in a race for the lowest Earth orbits</span><span class="src-meta">MIT Technology Review · 2026-12-04T10:00 · <a href="https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/" target="_blank" rel="noopener noreferrer">原文</a></span></li><li><span class="src-title">What has an AI company done now?! The quiz has the answer</span><span class="src-meta">NPR · 2026-12-04T10:00 · <a href="https://www.npr.org/2026/12/04/g-s1-156673/pedro-pascal-pantone-anthropic-baseball-caine-buffett-news-quiz" target="_blank" rel="noopener noreferrer">原文</a></span></li><li><span class="src-title">An OS with no threads: The Actor Model</span><span class="src-meta">Hacker News · 2026-12-04T09:34 · <a href="https://www.timdbg.com/posts/dbgos-actor-model/" target="_blank" rel="noopener noreferrer">原文</a></span></li><li><span class="src-title">亚马逊限制销售 AI 玩具</span><span class="src-meta">Solidot · 2026-12-04T09:31 · <a href="https://www.solidot.org/story?sid=86077" target="_blank" rel="noopener noreferrer">原文</a></span></li><li><span class="src-title">How I almost found the eMudhra d=4 Private Key</span><span class="src-meta">Hacker News · 2026-12-04T09:15 · <a href="https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html" target="_blank" rel="noopener noreferrer">原文</a></span></li><li><span class="src-title">AI 已经能「开盒」所有人</span><span class="src-meta">爱范儿 · 2026-12-04T08:48 · <a href="https://www.ifanr.com/1698594?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign" target="_blank" rel="noopener noreferrer">原文</a></span></li><li><span class="src-title">2026 数码趋势盘点：消费电子的黄金时代结束了</span><span class="src-meta">爱范儿 · 2026-12-04T07:05 · <a href="https://www.ifanr.com/1698489?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign" target="_blank" rel="noopener noreferrer">原文</a></span></li><li><span class="src-title">怀旧手记｜惠普 OmniBook 900B：1999 年的美系轻薄笔记本</span><span class="src-meta">少数派 · 2026-12-04T06:48 · <a href="https://sspai.com/post/119145" target="_blank" rel="noopener noreferrer">原文</a></span></li><li><span class="src-title">EA 确认《钢铁侠》实体版包含光盘，游戏内不含微交易</span><span class="src-meta">IT之家 · 2026-12-05T04:26 · <a href="https://www.ithome.com/1/037/382.htm" target="_blank" rel="noopener noreferrer">原文</a></span></li><li><span class="src-title">【IT之家开箱】华为鸿蒙一亿感恩有礼实体纪念章图赏：铜材质打造，纪念 HarmonyOS 里程碑时刻</span><span class="src-meta">IT之家 · 2026-12-05T04:24 · <a href="https://www.ithome.com/1/037/381.htm" target="_blank" rel="noopener noreferrer">原文</a></span></li><li><span class="src-title">每天不到一块给 AI 钱单独开个工位，终于不用和它抢鼠标了</span><span class="src-meta">爱范儿 · 2026-12-05T04:00 · <a href="https://www.ifanr.com/1698821?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign" target="_blank" rel="noopener noreferrer">原文</a></span></li><li><span class="src-title">UBS: 3,302 billionaires now hold almost $20T wealth</span><span class="src-meta">Hacker News · 2026-12-05T03:53 · <a href="https://www.ubs.com/global/en/media/display-page-ndp/en-20261203-bar26.html" target="_blank" rel="noopener noreferrer">原文</a></span></li><li><span class="src-title">Nvidia&#x27;s Huang said &#x27;I do not recall&#x27; 138 times when questioned by the House</span><span class="src-meta">NPR · 2026-12-05T03:49 · <a href="https://www.npr.org/2026/12/04/nx-s1-6066030/jensen-huang-nvidia-house-testimony" target="_blank" rel="noopener noreferrer">原文</a></span></li><li><span class="src-title">用了 AI 之后，我变得不幸福了</span><span class="src-meta">爱范儿 · 2026-12-05T02:03 · <a href="https://www.ifanr.com/1698631?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign" target="_blank" rel="noopener noreferrer">原文</a></span></li><li><span class="src-title">OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]</span><span class="src-meta">Hacker News · 2026-12-05T01:56 · <a href="https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf" target="_blank" rel="noopener noreferrer">原文</a></span></li><li><span class="src-title">Federal court allows Kennedy Center&#x27;s main building to close for renovations</span><span class="src-meta">NPR · 2026-12-04T20:55 · <a href="https://www.npr.org/2026/12/04/nx-s1-6065248/kennedy-center-closure-renovations" target="_blank" rel="noopener noreferrer">原文</a></span></li><li><span class="src-title">Bernie Sanders 呼吁对亿万富翁征税</span><span class="src-meta">Solidot · 2026-12-04T17:06 · <a href="https://www.solidot.org/story?sid=86083" target="_blank" rel="noopener noreferrer">原文</a></span></li><li><span class="src-title">男子在吃了牛排芝士三明治后疑因 AGS 过敏反应死亡</span><span class="src-meta">Solidot · 2026-12-04T15:55 · <a href="https://www.solidot.org/story?sid=86082" target="_blank" rel="noopener noreferrer">原文</a></span></li><li><span class="src-title">The Download: Air-breathing satellites and AI’s drug industry takeover</span><span class="src-meta">MIT Technology Review · 2026-12-04T13:10 · <a href="https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/" target="_blank" rel="noopener noreferrer">原文</a></span></li><li><span class="src-title">加州全票通过决议：为特斯拉、Zoox、Waymo 在机场开展自动驾驶接送服务扫清监管障碍</span><span class="src-meta">IT之家 · 2026-12-06T03:59 · <a href="https://www.ithome.com/1/037/622.htm" target="_blank" rel="noopener noreferrer">原文</a></span></li><li><span class="src-title">全何 DDR5 RDIMM 可超频灯条再进阶：新增 128GB 单条 8000MT/s 内存模组</span><span class="src-meta">IT之家 · 2026-12-06T03:59 · <a href="https://www.ithome.com/1/037/620.htm" target="_blank" rel="noopener noreferrer">原文</a></span></li><li><span class="src-title">Practical Quantum Safe Bitcoin</span><span class="src-meta">Hacker News · 2026-12-06T03:01 · <a href="https://github.com/EspressoSystems/PQSB" target="_blank" rel="noopener noreferrer">原文</a></span></li><li><span class="src-title">Plato&#x27;s Key-a rotation and a global scale let an LLM use other&#x27;s representations</span><span class="src-meta">Hacker News · 2026-12-06T02:30 · <a href="https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key" target="_blank" rel="noopener noreferrer">原文</a></span></li><li><span class="src-title">Trump renames 2 California landmarks in honor of John Wayne after airport name change</span><span class="src-meta">NPR · 2026-12-06T00:28 · <a href="https://www.npr.org/2026/12/05/nx-s1-6066541/trump-renames-2-california-landmarks-in-honor-of-john-wayne-after-airport-name-change" target="_blank" rel="noopener noreferrer">原文</a></span></li><li><span class="src-title">刚刚，OpenAI和Anthropic罕见联手声明：AI发现互联网密码学底层弱点，暂不构成威胁</span><span class="src-meta">爱范儿 · 2026-12-05T23:42 · <a href="https://www.ifanr.com/1698991?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign" target="_blank" rel="noopener noreferrer">原文</a></span></li><li><span class="src-title">Young Nigerians going off campus and getting online as social media industry booms</span><span class="src-meta">NPR · 2026-12-05T22:48 · <a href="https://www.npr.org/2026/12/05/nx-s1-6035811/young-nigerians-going-off-campus-and-getting-online-as-social-media-industry-booms" target="_blank" rel="noopener noreferrer">原文</a></span></li><li><span class="src-title">鸿蒙星光盛典把排面留给伙伴</span><span class="src-meta">爱范儿 · 2026-12-05T15:42 · <a href="https://www.ifanr.com/1698898?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign" target="_blank" rel="noopener noreferrer">原文</a></span></li><li><span class="src-title">比特币币值跌至 4.1 万美元左右</span><span class="src-meta">Solidot · 2026-12-05T14:02 · <a href="https://www.solidot.org/story?sid=86088" target="_blank" rel="noopener noreferrer">原文</a></span></li><li><span class="src-title">天问二号完成首次小行星采样</span><span class="src-meta">Solidot · 2026-12-05T13:30 · <a href="https://www.solidot.org/story?sid=86087" target="_blank" rel="noopener noreferrer">原文</a></span></li><li><span class="src-title">具透 Plus：向后量子密码学的提前迁移；Android 生态推进侧载应用身份验证</span><span class="src-meta">少数派 · 2026-12-05T09:01 · <a href="https://sspai.com/prime/story/inside-release-notes-261205" target="_blank" rel="noopener noreferrer">原文</a></span></li><li><span class="src-title">浏览器扩展合集：实用而有趣的浏览器扩展，我们又为你找到了这 7 款</span><span class="src-meta">少数派 · 2026-12-05T07:57 · <a href="https://sspai.com/post/120053" target="_blank" rel="noopener noreferrer">原文</a></span></li></ul></section>
+<section class="algorithm">
+  <h2>本周算法链</h2>
+  <p>汇总 77 条 / 7 个源；DeepSeek 二次整理为 3 条链、引用 7 条信号；本页由 DeepSeek 二次翻译/整理，不是原文摘抄；云端通线不读个人档案；条目未核验；强度只是启发式提示。</p>
+  <p class="muted">不按点击历史排序；不自动外发除 Server酱 以外的内容；所有条目与推断均未核验。</p>
+</section>
+<footer class="foot">
+  <span>推断，不是结论。核验、结算、预测在本地账簿另做。</span>
+  <span>2026-11-30 ~ 2026-12-06 · 通线</span>
+</footer>
+</div></body></html>
