@@ -1,0 +1,131 @@
+{
+ "day": "2026-12-09",
+ "items": [
+  {
+   "id": 11,
+   "title": "能装下约 1.2 万部 1080P 电影：AI 找出新配方，单块硬盘有望飙到 60TB 级",
+   "summary": "IT之家 12 月 9 日消息，科技媒体 Tom's Hardware 于 12 月 7 日发布博文，报道称日本国立材料科学研究所（NIMS）的研究人员利用机器学习， 从 480 种可能的工艺组合中，筛选出适用于 60TB 级大容量硬盘的磁性介质制备方案。 相关成果已发表于《npj Computational Materials》期刊。如果按照十进制计算，60TB 约为 6 万 GB。每张 5MB 估算，可以装下 120 亿张； 按照 1080P 每部约 5GB 估算，可以装下约 1.2 万部电影。 报道指出目前最先进的硬盘采用铁铂（FePt）磁性薄膜，配合热辅助磁记录技术，面密度约为每平方英寸 2.2Tb，采用叠瓦式记录时容量最高可达 44TB。但要优化这类材料的成分、微观结构和制备工艺，往往耗时长、成本高。 研究团队以 60 组已有实验数据为基础，用机器学习在 6 个沉积参数构成的 480 种组合中寻找最优解。结果只额外做了 14 次实验，就得到了面密度可超过 3Tbit / in² 的磁性介质，对应容量约 60TB。 配方上，新材料在铁铂合金中加入氮化硼和碳。其中碳可以限制晶粒横",
+   "feed_name": "IT之家",
+   "published_at": "2026-12-09T07:23:47+00:00",
+   "fetched_at": "2026-12-09T07:53:00+00:00",
+   "url": "https://www.ithome.com/1/039/167.htm"
+  },
+  {
+   "id": 12,
+   "title": "英特尔酷睿 Ultra 9 4950K 早期 CPU 跑分曝光：单核已超越 285K",
+   "summary": "IT之家 12 月 9 日消息，英特尔酷睿 Ultra 9 4950K 的早期跑分数据陆续曝光。继 NPU AI 跑分之后，Geekbench CPU 跑分也已经被挖出。 这款旗舰处理器采用 Nova Lake-S 架构、拥有 28 颗物理核心，在 Geekbench 4 中单核得分为 11557 分，多核得分为 98889 分；在 Geekbench 5 中，单核得分为 2643 分，多核得分为 28588 分。 TechPowerUp 对比了现有 Ultra 9 285K 的测试数据。后者在 Geekbench 4 中的单核成绩通常为 10500 至 10700 分，在 Geekbench 5 中通常为 2300 至 2450 分。按照这一对比，4950K 在两款测试软件中的单核成绩均有明显提升。 多核成绩方面，在 Geekbench 5 中，4950K 的 28588 分略高于 Ultra 9 285K（通常 25500~28000 分）；但在 Geekbench 4 中，其 98889 分反而低于 285K 通常能达到的 107000~110000 分。 爆料人士 HXL 还将",
+   "feed_name": "IT之家",
+   "published_at": "2026-12-09T07:22:45+00:00",
+   "fetched_at": "2026-12-09T07:53:00+00:00",
+   "url": "https://www.ithome.com/1/039/166.htm"
+  },
+  {
+   "id": 91,
+   "title": "英伟达和 OpenAI 联手，想让你的 AI 也能「携号转网」",
+   "summary": "你的 AI 吃醋了 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "feed_name": "爱范儿",
+   "published_at": "2026-12-09T07:00:38+00:00",
+   "fetched_at": "2026-12-09T07:53:03+00:00",
+   "url": "https://www.ifanr.com/1699637?utm_source=rss&utm_medium=rss&utm_campaign"
+  },
+  {
+   "id": 141,
+   "title": "House panel says CIA interfered with findings about 'Havana syndrome'",
+   "summary": "The House Intelligence Committee said Tuesday that U.S. intelligence officials dismissed findings of medical experts on brain injuries and mocked victims of the mysterious ailment.",
+   "feed_name": "NPR",
+   "published_at": "2026-12-09T06:49:16+00:00",
+   "fetched_at": "2026-12-09T07:53:05+00:00",
+   "url": "https://www.npr.org/2026/12/09/nx-s1-6070439/house-panel-intelligence-havana-syndrome"
+  },
+  {
+   "id": 121,
+   "title": "The Intel 8087 chip: logarithm algorithms",
+   "summary": "Article URL: http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html Comments URL: https://news.ycombinator.com/item?id=50819142 Points: 25 # Comments: 4",
+   "feed_name": "Hacker News",
+   "published_at": "2026-12-09T06:28:47+00:00",
+   "fetched_at": "2026-12-09T07:53:04+00:00",
+   "url": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html"
+  },
+  {
+   "id": 92,
+   "title": "人类已经不是 AI 最大的用户：3130万亿Token智能体接管八成 ，国产模型成最大赢家",
+   "summary": "3130 万亿 Token 揭开 AI 市场的另一面 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "feed_name": "爱范儿",
+   "published_at": "2026-12-09T05:53:55+00:00",
+   "fetched_at": "2026-12-09T07:53:03+00:00",
+   "url": "https://www.ifanr.com/1699870?utm_source=rss&utm_medium=rss&utm_campaign"
+  },
+  {
+   "id": 122,
+   "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
+   "summary": "Article URL: https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/ Comments URL: https://news.ycombinator.com/item?id=50818663 Points: 45 # Comments: 11",
+   "feed_name": "Hacker News",
+   "published_at": "2026-12-09T05:08:06+00:00",
+   "fetched_at": "2026-12-09T07:53:04+00:00",
+   "url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/"
+  },
+  {
+   "id": 1,
+   "title": "城市漫步指南｜四探霓虹：东京、箱根、金泽和名古屋",
+   "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ... 查看全文",
+   "feed_name": "少数派",
+   "published_at": "2026-12-09T02:41:01+00:00",
+   "fetched_at": "2026-12-09T07:53:00+00:00",
+   "url": "https://sspai.com/post/120073"
+  },
+  {
+   "id": 142,
+   "title": "How ChatGPT helped Canadian school shooter plan an attack and avoid detection",
+   "summary": "Despite internal warnings, the company failed to alert the authorities to the shooter's plans, according to new court filings that quote chats between the chatbot and the alleged shooter.",
+   "feed_name": "NPR",
+   "published_at": "2026-12-09T01:05:27+00:00",
+   "fetched_at": "2026-12-09T07:53:05+00:00",
+   "url": "https://www.npr.org/2026/12/08/nx-s1-6069908/openai-chatgpt-tumbler-ridge-mass-shooting"
+  },
+  {
+   "id": 2,
+   "title": "派早报：Google 发布 Nano Banana 3、Nothing 发布 AI 记录耳机 Ear (note) 等",
+   "summary": "北京试点智驾专属车险，魅族发布魅蓝 30 等。 查看全文",
+   "feed_name": "少数派",
+   "published_at": "2026-12-09T00:30:59+00:00",
+   "fetched_at": "2026-12-09T07:53:00+00:00",
+   "url": "https://sspai.com/post/120249"
+  },
+  {
+   "id": 111,
+   "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+   "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate the real world. Today’s frontier models…",
+   "feed_name": "MIT Technology Review",
+   "published_at": "2026-12-08T17:00:00+00:00",
+   "fetched_at": "2026-12-09T07:53:04+00:00",
+   "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/"
+  },
+  {
+   "id": 112,
+   "title": "Energy Systems for the Future",
+   "summary": "",
+   "feed_name": "MIT Technology Review",
+   "published_at": "2026-12-08T15:54:39+00:00",
+   "fetched_at": "2026-12-09T07:53:04+00:00",
+   "url": "https://www.technologyreview.com/2026/12/08/1151604/energy-systems-for-the-future/"
+  },
+  {
+   "id": 71,
+   "title": "科学家发现一种隐藏生物钟与月球相关",
+   "summary": "人体生物钟被普遍认为是在演化压力下形成的。根据发表在 PNAS 期刊上的一项研究，一个隐藏生物钟与月球相关。研究团队分析了三个不同群体 12,597 个夜晚的睡眠数据。这三个群体分别为：美国华盛顿西雅图的 116 位居民，阿根廷 Toba/Qom 社区的 192 位原居民，加州圈养的铜色伶猴(Plecturocebus cupreus) 。数据显示，当月球引力达到峰值时（每 15 天一次），人类平均入睡时间会推迟约 20-30 分钟。西雅图居民身上的关联更为显著——当地的人造光影响很大，表明月球引力产生的影响比月光更大。猴子身上也观察到了类似的睡眠模式。研究人员认为，月光和月球引力都可能在向人体传递信号，提示何时该入睡。当太阳和月球连成一线时，太阳引力会叠加在月球引力之上，也发挥了一定作用。",
+   "feed_name": "Solidot",
+   "published_at": "2026-12-08T14:57:02+00:00",
+   "fetched_at": "2026-12-09T07:53:02+00:00",
+   "url": "https://www.solidot.org/story?sid=86116"
+  },
+  {
+   "id": 72,
+   "title": "《战争雷霆》论坛关闭",
+   "summary": "曾经多次泄露军事机密的《战争雷霆》论坛宣布关闭。《战争雷霆》开发商 Gaijin Entertainment 称，在线环境始终在变，在游戏开发早期专门的论坛是玩家在网上进行交流的主要方式。最近几年情况发生了变化，官方论坛正逐渐被更快捷的网络交流方式所取代。现在是时候做出改变了。它宣布用 Discord 取代论坛进行游戏讨论。从 12 月 28 日起，《战争雷霆》官方论坛将转为只读模式；2 月 8 日之后论坛将彻底关闭，届时所有数据包括帖子、评论和私信都将被删除。",
+   "feed_name": "Solidot",
+   "published_at": "2026-12-08T14:25:06+00:00",
+   "fetched_at": "2026-12-09T07:53:02+00:00",
+   "url": "https://www.solidot.org/story?sid=86115"
+  }
+ ]
+}
