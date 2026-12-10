@@ -1,0 +1,131 @@
+{
+ "day": "2026-12-10",
+ "items": [
+  {
+   "id": 11,
+   "title": "通义千问发布 Qwen-SVG：用纯 SVG 代码统一生成图像、视频、文字与音频",
+   "summary": "IT之家 12 月 10 日消息，通义千问团队今日发文，提出新的技术思路，也就是 Qwen-SVG 技术。这是一种以纯代码统一生成视觉、语言与音频的多模态技术方案。 该技术通过结构化代码描述图像、视频、文字和声音，并将四类内容整合到同一份 SVG 文件中，再通过浏览器渲染和 JavaScript 解码，实现多模态内容生成。 通义千问团队表示，多模态智能面临的核心挑战之一是不同模态之间的语义对齐。语言通过符号承载显式语义，视觉依靠像素记录时空变化，音频则通过波形刻画声学动态。传统视觉和音频生成通常需要将数据映射至隐空间提取语义，但这类表征往往较为隐式，难以直接解释和编辑。 Qwen-SVG 希望通过显式、统一且可解释的代码表征弥合不同模态之间的语义鸿沟。IT之家注意到，其技术体系主要由四部分组成，分别负责图像、视频、语言和音频生成。 视觉方面，CodeImage 使用 SVG 的 和基本图形构建物体，通过 等渐变元素表现光影和材质，并利用 对物体及其部件进行分组。这种方式不仅能够生成图像，还能根据代码结构定位和修改具体元素。 视频方面，CodeVideo 在静态图像结构上加入运动和时间信",
+   "feed_name": "IT之家",
+   "published_at": "2026-12-10T11:08:13+00:00",
+   "fetched_at": "2026-12-10T11:30:51+00:00",
+   "url": "https://www.ithome.com/1/040/101.htm"
+  },
+  {
+   "id": 12,
+   "title": "小米卢伟冰：2026 年手机行业迎来前所未有的挑战，过去一年内存成本暴涨近 4 倍",
+   "summary": "IT之家 12 月 10 日消息，在今晚的小米 18 旗舰新品发布会上，小米集团合伙人 / 总裁、手机部总裁、小米品牌总经理卢伟冰登台主讲。 卢伟冰表示， 2026 年，手机行业迎来了前所未有的挑战 。他分享的数据显示， 过去一年内存成本暴涨近 4 倍 （ 2025.Q3-2026.Q4 ）。 IT之家注意到，在 12 月 7 日，卢伟冰还在微博发文谈到今年内存涨价对科技行业的影响时，卢伟冰认为这是全手机行业共同面对的命题。这一年来，每家厂商都非常努力、竭尽全力。但行业里每个从业者都清楚， 这一轮内存涨价远未结束，手机价格接下来还会继续上涨 。",
+   "feed_name": "IT之家",
+   "published_at": "2026-12-10T11:06:25+00:00",
+   "fetched_at": "2026-12-10T11:30:51+00:00",
+   "url": "https://www.ithome.com/1/040/100.htm"
+  },
+  {
+   "id": 111,
+   "title": "The EV transition is coming. What happens to gas stations?",
+   "summary": "Imagine a future where most drivers have switched to EVs and there are just a handful of gas-powered stragglers driving around your city. Those holdouts will still need to fuel up, but they certainly won’t need all the gas stations we have in operation today. As researchers found in a new study, we’ll probably be…",
+   "feed_name": "MIT Technology Review",
+   "published_at": "2026-12-10T11:00:00+00:00",
+   "fetched_at": "2026-12-10T11:30:54+00:00",
+   "url": "https://www.technologyreview.com/2026/12/10/1152063/gas-stations-closing/"
+  },
+  {
+   "id": 71,
+   "title": "Anthropic CEO Dario Amodei 亲自批准从影子图书馆 BT 下载盗版电子书",
+   "summary": "Dario Amodei 在任职 OpenAI 以及联合创办 Anthropic 期间亲自批准了从影子图书馆如 LibGen 下载盗版电子书。根据最新解密法庭文件和诉状：Dario Amodei 在 OpenAI 任职期间直接访问了 LibGen，通过 BT 下载方式获取和使用了盗版内容，然后向储存了 LibGen 内容的 OpenAI GitHub 库递交了标记为 register libgen 的变更。在创办 Anthropic 期间他直接参与了公司的 AI 数据获取工作，亲自批准和直接参与了从 LibGen 等影子图书馆下载盗版内容。图书出版商认为，Amodei 的行为直接导致了非法的 BT 下载，如果没有他的指示与授权，这些侵权行为本不会发生。出版商寻求针对每部作品处以最高 15 万美元的赔偿；诉状共列出了 714 部 BT 下载的作品，意味着仅此一项索赔总金额最高达到 1.07 亿美元以上。",
+   "feed_name": "Solidot",
+   "published_at": "2026-12-10T10:52:03+00:00",
+   "fetched_at": "2026-12-10T11:30:52+00:00",
+   "url": "https://www.solidot.org/story?sid=86134"
+  },
+  {
+   "id": 91,
+   "title": "3.2 秒破百！奔驰推出纯电 AMG C 53，起售价 8 万欧元",
+   "summary": "不像 AMG，却又很 AMG。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "feed_name": "爱范儿",
+   "published_at": "2026-12-10T10:28:18+00:00",
+   "fetched_at": "2026-12-10T11:30:54+00:00",
+   "url": "https://www.ifanr.com/1700223?utm_source=rss&utm_medium=rss&utm_campaign"
+  },
+  {
+   "id": 121,
+   "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+   "summary": "Article URL: https://blog.cloudflare.com/1111-withdrawal-from-belgium/ Comments URL: https://news.ycombinator.com/item?id=50836021 Points: 194 # Comments: 114",
+   "feed_name": "Hacker News",
+   "published_at": "2026-12-10T10:10:33+00:00",
+   "fetched_at": "2026-12-10T11:30:55+00:00",
+   "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/"
+  },
+  {
+   "id": 122,
+   "title": "Why Postgres synchronous replication doesn't have to cost 3x",
+   "summary": "Article URL: https://clickhouse.com/blog/why-postgres-synchronous-replication-doesnt-have-to-cost-3x Comments URL: https://news.ycombinator.com/item?id=50835970 Points: 9 # Comments: 1",
+   "feed_name": "Hacker News",
+   "published_at": "2026-12-10T10:04:07+00:00",
+   "fetched_at": "2026-12-10T11:30:55+00:00",
+   "url": "https://clickhouse.com/blog/why-postgres-synchronous-replication-doesnt-have-to-cost-3x"
+  },
+  {
+   "id": 141,
+   "title": "This California city already had a soda tax. Voters just agreed to double it",
+   "summary": "Many midterm voters were motivated by concerns about inflation and affordability. But in Berkeley, Calif. voters chose to double an existing tax on sodas and sugary drinks.",
+   "feed_name": "NPR",
+   "published_at": "2026-12-10T10:00:00+00:00",
+   "fetched_at": "2026-12-10T11:30:55+00:00",
+   "url": "https://www.npr.org/2026/12/10/nx-s1-6049119/this-california-city-already-had-a-soda-tax-voters-just-agreed-to-double-it"
+  },
+  {
+   "id": 142,
+   "title": "Morning news brief",
+   "summary": "Lawmakers race to avoid government shutdown, Labor Department cost-of-living report expected to show prices are still climbing, Israeli parliament to vote on opposition leader Gadi Eisenkot.",
+   "feed_name": "NPR",
+   "published_at": "2026-12-10T09:47:41+00:00",
+   "fetched_at": "2026-12-10T11:30:55+00:00",
+   "url": "https://www.npr.org/2026/12/10/nx-s1-6064818/morning-news-brief"
+  },
+  {
+   "id": 72,
+   "title": "Google 称 13 台量子计算机能在 21 秒内破解一个比特币私钥",
+   "summary": "Google Quantum AI 和瑞典皇家理工学院的研究人员发表论文估计，13 台联网量子计算机可在 21 秒内破解比特币私钥；将在交易确认前恢复私钥的理论概率从 61.4% 提高至 96.6%。当然目前量子计算机还不存在，而比特币开发者也在探索转向后量子加密技术。研究人员估计，使用单台预准备好的量子计算机恢复私钥需要 292 秒，通过将工作负载分配给多台量子机器破解时间可缩短至 21 秒。比特币平均每 10 分钟产生一个区块，研究人员的数学模型显示，在交易确认前恢复私钥的概率将从 61.4% 跃升至 96.6%。比特币安全联盟（Bitcoin Security Consortium）周三在 X 上发表声明称，这纯粹是理论估算，对比特币目前毫无影响。",
+   "feed_name": "Solidot",
+   "published_at": "2026-12-10T09:37:19+00:00",
+   "fetched_at": "2026-12-10T11:30:52+00:00",
+   "url": "https://www.solidot.org/story?sid=86133"
+  },
+  {
+   "id": 92,
+   "title": "前 iOS 灵魂设计师，正在为 AI 重新发明手机",
+   "summary": "先造一颗恒星，再造一群行星 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "feed_name": "爱范儿",
+   "published_at": "2026-12-10T08:32:57+00:00",
+   "fetched_at": "2026-12-10T11:30:54+00:00",
+   "url": "https://www.ifanr.com/1700177?utm_source=rss&utm_medium=rss&utm_campaign"
+  },
+  {
+   "id": 1,
+   "title": "一日一技｜借 ESP8266 实现 NAS 远程开机",
+   "summary": "用 Cloudflare Worker 当外网按钮和状态机，用一块 ESP8266 当信使发 Wake-on-LAN。 查看全文",
+   "feed_name": "少数派",
+   "published_at": "2026-12-10T06:10:09+00:00",
+   "fetched_at": "2026-12-10T11:30:50+00:00",
+   "url": "https://sspai.com/post/117393"
+  },
+  {
+   "id": 2,
+   "title": "冬天也不用裹成球，这是你需要了解的冬季穿衣指南",
+   "summary": "你必须要知道的秋衣外穿和 ECWCS 穿衣系统的细节。 查看全文",
+   "feed_name": "少数派",
+   "published_at": "2026-12-10T03:32:51+00:00",
+   "fetched_at": "2026-12-10T11:30:50+00:00",
+   "url": "https://sspai.com/post/93614"
+  },
+  {
+   "id": 112,
+   "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+   "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher whose previous attempt at prediction, “What 2026 Looks…",
+   "feed_name": "MIT Technology Review",
+   "published_at": "2026-12-09T14:54:05+00:00",
+   "fetched_at": "2026-12-10T11:30:54+00:00",
+   "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/"
+  }
+ ]
+}
