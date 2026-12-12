@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>今日事报 · 2026-12-12</title>
+<style>
+:root { --paper:#f6f2ea; --ink:#1b1a17; --soft:#4a463e; --muted:#8a8376;
+  --line:#d8d0c0; --red:#9e3b2e; }
+* { box-sizing:border-box; }
+body { margin:0; background:radial-gradient(1200px 600px at 10% -10%, #fbf8f2, transparent 60%), var(--paper);
+  color:var(--ink); font:16px/1.8 "Songti SC","Noto Serif SC",Georgia,serif; }
+.page { max-width:1040px; margin:0 auto; padding:52px 30px 70px; }
+.masthead { display:flex; align-items:flex-end; justify-content:space-between; gap:20px;
+  border-bottom:1px solid var(--ink); padding-bottom:16px; }
+.kicker { font-size:12px; letter-spacing:.26em; color:var(--red); margin-bottom:8px; }
+h1 { margin:0; font-size:42px; letter-spacing:.06em; }
+.date { color:var(--muted); font-size:13px; letter-spacing:.14em; margin-top:8px; }
+.seal { width:52px; height:52px; border:1.5px solid var(--red); color:var(--red);
+  display:grid; place-items:center; font-size:14px; letter-spacing:.18em;
+  writing-mode:vertical-rl; text-orientation:upright; }
+.thesis { margin:30px 0 6px; font-size:20px; line-height:1.8; }
+.lede { color:var(--soft); font-size:13.5px; margin:0 0 28px; }
+.bearing-block { margin:26px 0 30px; border-top:1px solid var(--line); border-bottom:1px solid var(--line); padding:16px 0 6px; }
+.bearing-block h2 { margin:0 0 10px; font-size:20px; letter-spacing:.08em; color:var(--red); }
+.bearing-block .bearing { padding:12px 0 14px; border-top:1px dotted var(--line); }
+.bearing-block .bearing-head { display:flex; justify-content:space-between; gap:12px; align-items:baseline; }
+.bearing-block .no { color:var(--red); font-size:12px; letter-spacing:.12em; }
+.bearing-block .tag, .bearing-block .path, .bearing-block .meta { color:var(--muted); font-size:12px; }
+.bearing-block .carrier { margin:6px 0 2px; font-size:18px; }
+.bearing-block .action { margin:8px 0; }
+.chain { margin:36px 0 0; }
+.chain-head { display:flex; align-items:baseline; gap:12px; border-top:1px solid var(--line); padding-top:16px; }
+.chain-no { font-size:12px; letter-spacing:.28em; color:var(--red); }
+.chain-title { margin:0; font-size:25px; letter-spacing:.05em; }
+.strength { margin-left:auto; font-size:12px; letter-spacing:.12em; color:var(--muted); }
+.spread { display:grid; grid-template-columns:minmax(0,1fr) 40px minmax(0,1fr); margin-top:18px; }
+.cause,.effect { padding:0 2px; }
+.axis { position:relative; display:flex; justify-content:center; }
+.axis::before { content:""; position:absolute; top:6px; bottom:6px; width:1px;
+  background:linear-gradient(var(--line), var(--soft), var(--line)); opacity:.5; }
+.axis .dot { width:7px; height:7px; border-radius:50%; background:var(--red); margin-top:40px;
+  position:relative; z-index:1; box-shadow:0 0 0 5px var(--paper); }
+.col-head { font-size:12.5px; letter-spacing:.2em; color:var(--muted); margin:0 0 10px; }
+.col-head b { color:var(--ink); letter-spacing:.08em; }
+.signal { margin:0 0 14px; }
+.signal .t { font-size:16px; line-height:1.65; margin:0; }
+.signal .src { margin:4px 0 0; font-size:12px; color:var(--muted); }
+.signal .src a { color:var(--muted); text-decoration:none; border-bottom:1px dotted var(--muted); }
+.signal .src a:hover { color:var(--red); border-color:var(--red); }
+.effect ul { list-style:none; margin:0; padding:0; }
+.effect li { position:relative; padding-left:1.1em; margin:0 0 10px; font-size:15.5px; }
+.effect li::before { content:"—"; position:absolute; left:0; color:#b8604f; }
+.reasoning { margin:16px 0 0; padding:14px 16px; border:1px solid var(--line); background:rgba(255,255,255,.3); }
+.reasoning .label { margin:0 0 6px; font-size:12px; letter-spacing:.22em; color:var(--red); }
+.reasoning p { margin:0 0 6px; font-size:14px; color:var(--soft); }
+.reasoning .doubt { color:var(--muted); font-size:12.5px; }
+.algorithm { margin-top:44px; border-top:1px solid var(--ink); padding-top:18px; }
+.algorithm h2 { font-size:20px; margin:0 0 8px; letter-spacing:.06em; }
+.algorithm p { margin:0 0 6px; color:var(--soft); font-size:13.5px; }
+.algorithm .muted { color:var(--muted); font-size:12.5px; }
+.sources { margin-top:30px; border-top:1px solid var(--line); padding-top:16px; }
+.sources h2 { font-size:19px; margin:0 0 10px; letter-spacing:.05em; }
+.sources ul { list-style:none; margin:0; padding:0; }
+.sources li { display:flex; justify-content:space-between; gap:14px; padding:7px 0;
+  border-bottom:1px dashed var(--line); font-size:13px; }
+.sources .src-title { color:var(--ink); }
+.sources .src-meta { color:var(--muted); white-space:nowrap; font-size:12px; }
+.sources a { color:var(--muted); text-decoration:none; border-bottom:1px dotted var(--muted); }
+.foot { margin-top:34px; padding-top:12px; border-top:1px solid var(--line);
+  color:var(--muted); font-size:12px; display:flex; justify-content:space-between; gap:16px; }
+@media (max-width:760px) {
+  .page { padding:32px 18px 54px; }
+  h1 { font-size:32px; }
+  .spread { grid-template-columns:1fr; }
+  .axis { display:none; }
+  .effect { margin-top:16px; }
+  .foot { flex-direction:column; }
+}
+</style></head><body><div class="page">
+<header class="masthead">
+  <div>
+    <div class="kicker">今日事报 · 云端通线</div>
+    <h1>今日事报</h1>
+    <div class="date">2026-12-12 · 14 条信号 · 取 3 条链</div>
+  </div>
+  <div class="seal" aria-hidden="true">事报</div>
+</header>
+<p class="thesis">AI 正从模型层向算力硬件、资本布局与监管博弈同时外溢，但今日信号更多是分散的落点，尚不足以拼成一条完整主线。</p>
+<p class="lede">因与果都摆在下面；中间的链路完整写出。云端不读你的档案，所以这是通线版本；个体线仍在本地。</p>
+
+
+<section class="chain">
+  <div class="chain-head">
+    <span class="chain-no">链一</span>
+    <h2 class="chain-title">AI 算力向本地与基建下沉</h2>
+    <span class="strength">中 · 二次整理</span>
+  </div>
+  <div class="spread">
+    <div class="cause">
+      <p class="col-head"><b>因</b>　今天出现的信号</p>
+      <div class="signal"><p class="t">惠普推出 Z2 Mini G3a 迷你工作站，采用 AMD 锐龙 AI Max PRO 400 系列平台，最高可选锐龙 AI Max+ PRO 495，并提供最高 192GB LPDDR5X 统一内存，面向 3D 设计、渲染和本地 AI 模型运行，预计 2027 年 2 月开售且未公布售价。</p><p class="src">IT之家 · 2026-12-12T12:15 · <a href="https://www.ithome.com/1/041/033.htm" target="_blank" rel="noopener noreferrer">原文</a></p></div><div class="signal"><p class="t">NPR 报道，多地数据中心开发商尝试用蓝色墙面、谷仓风格外墙等设计改善外观，但专家和周边居民认为好设计不能只停留在表面修饰。</p><p class="src">NPR · 2026-12-12T12:00 · <a href="https://www.npr.org/2026/12/12/nx-s1-6068166/ai-data-center-design-architecture" target="_blank" rel="noopener noreferrer">原文</a></p></div><div class="signal"><p class="t">Hacker News 上一条讨论称，LakeFS 在 MLPerf Storage 测试中表现优于 Amazon S3 的 Mountpoint。</p><p class="src">Hacker News · 2026-12-12T10:20 · <a href="https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/" target="_blank" rel="noopener noreferrer">原文</a></p></div>
+    </div>
+    <div class="axis"><span class="dot"></span></div>
+    <div class="effect">
+      <p class="col-head"><b>果</b>　我由此推断</p>
+      <ul><li>AI 工作负载正同时向桌面端本地运行和后台存储/设施层扩散，硬件与数据基础设施的竞争面在变宽。</li><li>数据中心的外观争议说明算力扩张已进入社区感知阶段，设计改进可能成为选址与审批中的现实变量。</li><li>存储性能对比若被更多复现，可能影响团队在对象存储接入方式上的选型讨论。</li></ul>
+    </div>
+  </div>
+  <div class="reasoning">
+    <p class="label">我的链路</p>
+    <p>三条信号分别落在终端硬件、设施外观和存储性能，共同指向 AI 算力落地的物理与工程约束，但彼此没有直接因果，只能作为同一方向的弱关联。</p>
+    <p class="doubt">可能看错：把迷你工作站、数据中心外观和存储基准放在一起可能过度归纳，三者实际分属不同决策链。 本条基于 3 条信号、未核验。</p>
+  </div>
+</section>
+<section class="chain">
+  <div class="chain-head">
+    <span class="chain-no">链二</span>
+    <h2 class="chain-title">开放权重模型面临登记压力</h2>
+    <span class="strength">中 · 二次整理</span>
+  </div>
+  <div class="spread">
+    <div class="cause">
+      <p class="col-head"><b>因</b>　今天出现的信号</p>
+      <div class="signal"><p class="t">美国两党议员提出 TRACE Act，要求 Hugging Face、GitHub 等平台对托管的特定模型及工具用户进行注册登记，报道称该法案针对开放权重模型，提案议员接受过 Anthropic 巨额资助。</p><p class="src">Solidot · 2026-12-11T15:23 · <a href="https://www.solidot.org/story?sid=86148" target="_blank" rel="noopener noreferrer">原文</a></p></div><div class="signal"><p class="t">爱范儿早报提到 GPT-6.3 Astra 发布且额度翻三倍、OpenAI 在上海设子公司，以及 Google 工程师因 AI 安全担忧离职并称公司违背武器开发承诺。</p><p class="src">爱范儿 · 2026-12-12T01:00 · <a href="https://www.ifanr.com/1700690?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign" target="_blank" rel="noopener noreferrer">原文</a></p></div>
+    </div>
+    <div class="axis"><span class="dot"></span></div>
+    <div class="effect">
+      <p class="col-head"><b>果</b>　我由此推断</p>
+      <ul><li>开放权重模型的托管平台可能面临合规登记负担，进而改变开发者获取和分发模型的方式。</li><li>头部 AI 公司的安全争议与立法动向并行，可能加剧行业对“开放”与“受控”路线的分化讨论。</li><li>若登记要求落地，平台与模型使用者之间的责任边界会成为新的争议点。</li></ul>
+    </div>
+  </div>
+  <div class="reasoning">
+    <p class="label">我的链路</p>
+    <p>一条是直接针对开放权重模型的立法信号，另一条是闭源头部公司扩张与安全争议的侧面信号，二者共同勾勒出 AI 治理与商业路线之间的张力，但关联是启发式的。</p>
+    <p class="doubt">可能看错：TRACE Act 仍只是提案，且早报条目信息密度低，不能据此推断立法通过概率或行业实际反应。 本条基于 2 条信号、未核验。</p>
+  </div>
+</section>
+<section class="chain">
+  <div class="chain-head">
+    <span class="chain-no">链三</span>
+    <h2 class="chain-title">AI 进入医疗与科研场景</h2>
+    <span class="strength">弱 · 二次整理</span>
+  </div>
+  <div class="spread">
+    <div class="cause">
+      <p class="col-head"><b>因</b>　今天出现的信号</p>
+      <div class="signal"><p class="t">MIT Technology Review 的 The Download 提到 AI 正在快速进入 IVF 领域，但尚不清楚是否真正带来帮助；同一期还提到 Nvidia 的反走私计划。</p><p class="src">MIT Technology Review · 2026-12-11T13:10 · <a href="https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/" target="_blank" rel="noopener noreferrer">原文</a></p></div><div class="signal"><p class="t">两项研究调查低温刺激对情绪的影响，一项认为寒冷暴露作为情绪调节辅助手段有潜力，另一项在小鼠中发现对寒冷做出反应的神经回路，并对 40 名抑郁症患者做了初步试验，研究者强调需要更大规模研究。</p><p class="src">Solidot · 2026-12-11T15:10 · <a href="https://www.solidot.org/story?sid=86147" target="_blank" rel="noopener noreferrer">原文</a></p></div>
+    </div>
+    <div class="axis"><span class="dot"></span></div>
+    <div class="effect">
+      <p class="col-head"><b>果</b>　我由此推断</p>
+      <ul><li>AI 在辅助生殖等医疗环节的渗透正在加速，但效果验证仍滞后于应用铺开。</li><li>寒冷刺激与情绪的研究处于早期，若后续大规模试验跟进，可能为抑郁辅助干预提供新方向。</li><li>两条信号都体现“技术或干预先行、证据后补”的模式，但领域差异大，不宜直接类比。</li></ul>
+    </div>
+  </div>
+  <div class="reasoning">
+    <p class="label">我的链路</p>
+    <p>两条信号都涉及健康相关的新技术或新干预及其证据不确定性，放在一起是为了提示“应用快于验证”的共性，但一个是 AI 医疗，一个是神经科学研究，联系较弱。</p>
+    <p class="doubt">可能看错：把 IVF 中的 AI 与寒冷刺激研究并置可能牵强，二者没有共同的方法或产业背景。 本条基于 2 条信号、未核验。</p>
+  </div>
+</section>
+
+<section class="algorithm">
+  <h2>今日算法链</h2>
+  <p>输入 14 条 / 7 个源；DeepSeek 二次整理为 3 条链、引用 7 条信号；本页由 DeepSeek 二次翻译/整理，不是原文摘抄；云端通线不读个人档案；条目未核验；强度只是启发式提示。</p>
+  <p class="muted">不按点击历史排序；不自动外发除 Server酱 以外的内容；所有条目与推断均未核验。</p>
+</section>
+<footer class="foot">
+  <span>推断，不是结论。核验、结算、预测在本地账簿另做。</span>
+  <span>2026-12-12 · 通线</span>
+</footer>
+</div></body></html>
