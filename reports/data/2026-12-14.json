@@ -1,0 +1,122 @@
+{
+ "day": "2026-12-14",
+ "items": [
+  {
+   "id": 11,
+   "title": "海光信息：新一代 DCU 深算四号发布，满足大规模参数的模型训练及高并发云端推理场景",
+   "summary": "IT之家 12 月 14 日消息，海光信息今日公告，海光发布自主研发的新一代深度计算处理器（DCU）产品“深算四号（DCU-4G）”，目前处于客户送样及生态适配阶段。 深算四号延续了海光 DCU 系列产品对主流 AI 计算生态的兼容性设计，采用多芯粒架构，主要面向大模型训练、高通量推理及多智能体协作等应用场景。 据介绍，深算四号支持多层次的算力需求， 拓展了显存容量与显存带宽 ，在指令集层面进行了专项增强，进一步提升了训推混合负载下的实际可用算力效率。依托海光 Hygon System Link（HSL）总线协议等互联技术，深算四号支持与海光 CPU 一致性互联，配合海光第二代 Scale-up 高速互连芯片，可支撑超节点产品设计方案，实现 P/D（Prefill / Decode）分离一体化部署， 满足大规模参数的模型训练及高并发云端推理场景 。 截至目前，深算四号已完成内部功能测试与性能摸底，测试结果符合设计预期。 公司已开始向部分重点客户及生态合作伙伴提供工程样片 ，用于开展软硬件适配与场景验证工作。 IT之家注意到，海光信息今日宣布将在明日进行的光合组织 2026 人工智能创新",
+   "feed_name": "IT之家",
+   "published_at": "2026-12-14T10:47:19+00:00",
+   "fetched_at": "2026-12-14T10:57:38+00:00",
+   "url": "https://www.ithome.com/1/041/745.htm"
+  },
+  {
+   "id": 12,
+   "title": "荣耀 Magic 9 Lite 手机海外通过多项认证，有望近期发布",
+   "summary": "IT之家 12 月 14 日消息，据科技媒体 XpertPick 今天报道，荣耀近期面向全球市场推出 Magic 9 Lite+ 手机，该机是国行版 X80 Pro Max 的小幅改款版本。目前看来， 荣耀还在筹备一款 Magic 9 Lite 手机 ，有望近期发布。 IT之家从原报道获悉，一款型号为 ODN-NX1M 的荣耀新机已通过 GCF（全球认证论坛）与德国莱茵 TÜV 认证。GCF 数据库信息显示， 该机将被命名为 Magic 9 Lite ，而 TÜV 认证信息则显示该机将支持 44W 快充。 作为参考，荣耀 Magic 9 Lite+ 采用 6.8 英寸 1.5K 分辨率 OLED 曲面屏，支持 120Hz 刷新率。欧洲版本配备 9530mAh 电池，其他市场的版本则配备 11000mAh 电池，支持 80W 有线充电和 27W 反向充电。至于上述哪些配置会沿用至非 Plus 机型，目前仍有待观察。",
+   "feed_name": "IT之家",
+   "published_at": "2026-12-14T10:41:36+00:00",
+   "fetched_at": "2026-12-14T10:57:38+00:00",
+   "url": "https://www.ithome.com/1/041/743.htm"
+  },
+  {
+   "id": 91,
+   "title": "不挑设备、没有续航焦虑：Bose 用一根 USB-C 线，让降噪耳机回归「即插即用」",
+   "summary": "在这个万物皆涨的年代，一根耳机线成了好体验的「最低门槛」 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "feed_name": "爱范儿",
+   "published_at": "2026-12-14T10:14:43+00:00",
+   "fetched_at": "2026-12-14T10:57:41+00:00",
+   "url": "https://www.ifanr.com/1700529?utm_source=rss&utm_medium=rss&utm_campaign"
+  },
+  {
+   "id": 111,
+   "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+   "summary": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing. The startups interview doctors…",
+   "feed_name": "MIT Technology Review",
+   "published_at": "2026-12-14T10:00:00+00:00",
+   "fetched_at": "2026-12-14T10:57:41+00:00",
+   "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/"
+  },
+  {
+   "id": 141,
+   "title": "Meat grown from animal cells is showing up on menus. What is it?",
+   "summary": "Cultivated meat — which is grown in the lab with no live animals — is entering some restaurants for consumption but also being met with questions and in some cases opposition.",
+   "feed_name": "NPR",
+   "published_at": "2026-12-14T10:00:00+00:00",
+   "fetched_at": "2026-12-14T10:57:42+00:00",
+   "url": "https://www.npr.org/2026/12/14/nx-s1-6071930/chicken-lab-meat-cultivated-cells"
+  },
+  {
+   "id": 92,
+   "title": "专访 Apple 谢恩伟：AI 时代，我们得重新定义「开发者」",
+   "summary": "好游戏需要好舞台 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "feed_name": "爱范儿",
+   "published_at": "2026-12-14T09:49:48+00:00",
+   "fetched_at": "2026-12-14T10:57:41+00:00",
+   "url": "https://www.ifanr.com/1700882?utm_source=rss&utm_medium=rss&utm_campaign"
+  },
+  {
+   "id": 1,
+   "title": "派评 | 近期值得关注的 App",
+   "summary": ">下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀 查看全文",
+   "feed_name": "少数派",
+   "published_at": "2026-12-14T09:40:50+00:00",
+   "fetched_at": "2026-12-14T10:57:38+00:00",
+   "url": "https://sspai.com/post/120675"
+  },
+  {
+   "id": 71,
+   "title": "法国计划新建 14 座核反应堆",
+   "summary": "法国在 2022 年 2 月宣布将新建六座反应堆，现在法国总统 Emmanuel Macron 确认再建造八座新一代欧洲压水反应堆。新建核反应堆总数达到 14 座。Macron 称法国的核能复兴计划对增强法国的工业竞争力、创造就业机会以及实现气候目标至关重要。他认为在 AI 竞争中法国充足的电力供应是一大优势。法国目前正在运行的核反应堆共 57 座，首批六座新反应堆计划于 2038 年至 2043 年间投入使用。",
+   "feed_name": "Solidot",
+   "published_at": "2026-12-14T09:10:09+00:00",
+   "fetched_at": "2026-12-14T10:57:40+00:00",
+   "url": "https://www.solidot.org/story?sid=86160"
+  },
+  {
+   "id": 142,
+   "title": "Morning News Brief",
+   "summary": "Trump hosts G20 leaders in Florida, How will Republicans use the last week on the legislative calendar, White House holds an unusual \"hearing\" to weigh charges against a sitting Fed governor.",
+   "feed_name": "NPR",
+   "published_at": "2026-12-14T09:02:32+00:00",
+   "fetched_at": "2026-12-14T10:57:42+00:00",
+   "url": "https://www.npr.org/2026/12/14/nx-s1-6071913/morning-news-brief"
+  },
+  {
+   "id": 2,
+   "title": "从 iPhone Duo 到触摸屏 Mac，听开发者聊 Apple 游戏体验",
+   "summary": "在iPhone、iPad和Mac这些屏幕尺寸、交互方式各不相同的设备上玩游戏，体验上有什么区别？最近，我们有机会体验到了几款国内外开发商出品的游戏，其中不少还专门为iPhoneDuo做了适配。借着这个 ... 查看全文",
+   "feed_name": "少数派",
+   "published_at": "2026-12-14T08:12:46+00:00",
+   "fetched_at": "2026-12-14T10:57:38+00:00",
+   "url": "https://sspai.com/post/120661"
+  },
+  {
+   "id": 72,
+   "title": "调查显示 92% 的 Web 开发者使用 AI",
+   "summary": "一项对 291 名开发者、设计师、内容编辑等 CMS 用户的小规模 CMS 现状调查发现，92% 的受访者将 AI 与 CMS 结合使用，6% 的受访者甚至表示会让一个智能体发布所有内容。66% 的受访者表示为了在 ChatGPT、Perplexity 和 Google AI Overviews 等 AI 工具的回答中表现更好而改变了内容。受访者更青睐 Statamic、Craft CMS 和 October CMS 等小型 CMS，WordPress 正在大量流失用户，离开它的受访者人数远多于选择使用它的人数。还有很多受访者不使用 CMS 而是建立静态网站或使用 AI 构建的网站。",
+   "feed_name": "Solidot",
+   "published_at": "2026-12-14T07:59:52+00:00",
+   "fetched_at": "2026-12-14T10:57:40+00:00",
+   "url": "https://www.solidot.org/story?sid=86159"
+  },
+  {
+   "id": 121,
+   "title": "TortillaGit: TortoiseGit for Everyone!",
+   "summary": "Article URL: https://tortillagit.org Comments URL: https://news.ycombinator.com/item?id=50885546 Points: 32 # Comments: 51",
+   "feed_name": "Hacker News",
+   "published_at": "2026-12-14T05:10:43+00:00",
+   "fetched_at": "2026-12-14T10:57:42+00:00",
+   "url": "https://tortillagit.org"
+  },
+  {
+   "id": 122,
+   "title": "Show HN: Just Dashboard – a self-hosted control panel for a single Linux server",
+   "summary": "Article URL: https://github.com/JustDashboard/Just-Dashboard Comments URL: https://news.ycombinator.com/item?id=50885345 Points: 17 # Comments: 4",
+   "feed_name": "Hacker News",
+   "published_at": "2026-12-14T04:45:40+00:00",
+   "fetched_at": "2026-12-14T10:57:42+00:00",
+   "url": "https://github.com/JustDashboard/Just-Dashboard"
+  }
+ ]
+}
