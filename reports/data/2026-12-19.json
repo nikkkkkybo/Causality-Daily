@@ -1,0 +1,131 @@
+{
+ "day": "2026-12-19",
+ "items": [
+  {
+   "id": 11,
+   "title": "吉利、雷诺合资的浩思动力推出新型动力总成 F20，有望实现“油改混”“电改混”",
+   "summary": "IT之家 12 月 19 日消息，18 日，吉利与雷诺的合资企业浩思动力推出了新型紧凑型一体化动力总成 F20，有望让车企轻松把纯电车型 改成油电混动、插混或增程车型 。 其专为 替换原生纯电车型的前驱动单元 而设计，底部还留有充足的高压电池安装空间。F20 采用 P1+P3 架构，将 一台 2.0L 四缸汽油发动机、两台电机和一台混动变速箱 集成在一起。 其中，P1 电机与发动机曲轴直连，既负责给高压电池充电，也兼作汽油发动机的启动电机。负责驱动车辆的 P3 电机则连接变速箱输出端，输出端配有驻车锁止机构，以及通过离合器断开动力传递的机构。 混动专用变速箱有 单挡和四挡两个版本 ，负责整合发动机与电机的动力，再传递至前轮。 F20 还配备了 800V 电力电子单元 ，集成逆变器、DC-DC 变换器和动力总成控制单元。也就是说，车企只需对原车稍加改动，就能拆下纯电车型的前置电机，换上浩思动力的一体化动力总成。 IT之家从介绍获悉，F20 是一套平台化的混动解决方案，可搭配多种发动机、变速箱和电机，涡轮增压和自然吸气发动机均可适配。 后续还将推出 P2 架构版本 ，仅用一台电机，安装在汽",
+   "feed_name": "IT之家",
+   "published_at": "2026-12-19T01:57:15+00:00",
+   "fetched_at": "2026-12-19T02:31:05+00:00",
+   "url": "https://www.ithome.com/1/044/393.htm"
+  },
+  {
+   "id": 12,
+   "title": "“尊界 V800 事件”调查结果发布，央视详解如何明确断裂原因是在结构强度设计上",
+   "summary": "IT之家 12 月 19 日消息，据央视新闻报道，日前，国内某平台发布视频，三台尊界 V800 在每小时 100 公里到 0 紧急制动测试中，出现制动踏板支架断裂，迅速引发广泛关注。今天，工业和信息化部、中央网信办、市场监管总局联合成立的调查组公布了此次事件的调查结果。 调查结果显示， 制动踏板“结构强度设计”存在问题，是导致此次断裂的原因 ；同时，制造工艺没有问题，包括环境与老化也不是事件的成因。 央视新闻报道也详细揭秘了如何明确断裂原因是在结构强度设计上。针对本次事件通报中“未发现制造工艺、环境与老化等导致支架断裂的潜在因素”这一结论，结合汽车非金属构件失效鉴定的通用技术规范，中机车辆司法鉴定中心主任林淼告诉记者，在汽车结构件失效鉴定的标准流程中，通用的做法是采用失效树分析方法，通俗的理解就是： 把所有可能诱发失效的因素逐层拆解，逐项排查、逐一排除，最终锁定根因，这样能够保证结论严谨、无遗漏 。 制造工艺是失效鉴定首轮必查的核心维度。针对玻璃纤维增强聚丙烯这类注塑件，通常核查三项： 一是断口微观分析。 二是工艺过程合规性，追溯注塑温度、保压压力、玻纤取向等关键参数。 三是脱模、装配",
+   "feed_name": "IT之家",
+   "published_at": "2026-12-19T01:52:59+00:00",
+   "fetched_at": "2026-12-19T02:31:05+00:00",
+   "url": "https://www.ithome.com/1/044/392.htm"
+  },
+  {
+   "id": 91,
+   "title": "刚刚，ChatGPT「打电话」功能大升级，还「剧透」了 OpenAI 的首款硬件",
+   "summary": "当 AI 有了眼睛和耳朵，一块屏幕也就不再是人与 AI 交流的必需品。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "feed_name": "爱范儿",
+   "published_at": "2026-12-19T01:49:53+00:00",
+   "fetched_at": "2026-12-19T02:31:08+00:00",
+   "url": "https://www.ifanr.com/1702719?utm_source=rss&utm_medium=rss&utm_campaign"
+  },
+  {
+   "id": 121,
+   "title": "Expanding our safeguards on AI research",
+   "summary": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research Comments URL: https://news.ycombinator.com/item?id=50960304 Points: 20 # Comments: 7",
+   "feed_name": "Hacker News",
+   "published_at": "2026-12-19T01:45:19+00:00",
+   "fetched_at": "2026-12-19T02:31:11+00:00",
+   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+  },
+  {
+   "id": 122,
+   "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+   "summary": "Article URL: https://weirdware.io/aurora/cyberpunk-performance.html Comments URL: https://news.ycombinator.com/item?id=50960211 Points: 33 # Comments: 13",
+   "feed_name": "Hacker News",
+   "published_at": "2026-12-19T01:31:44+00:00",
+   "fetched_at": "2026-12-19T02:31:11+00:00",
+   "url": "https://weirdware.io/aurora/cyberpunk-performance.html"
+  },
+  {
+   "id": 92,
+   "title": "Gemini 又上新了，人人可用的新模型再次刷新 AI 斩杀线",
+   "summary": "把智商维持在够用的及格线之上，再把速度和价格卷到极致，也是接下来所有模型厂商都要硬啃的本分。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "feed_name": "爱范儿",
+   "published_at": "2026-12-19T00:50:02+00:00",
+   "fetched_at": "2026-12-19T02:31:08+00:00",
+   "url": "https://www.ifanr.com/1702691?utm_source=rss&utm_medium=rss&utm_campaign"
+  },
+  {
+   "id": 141,
+   "title": "Rep. Cory Mills referred to DOJ over cash payments, alleged misconduct",
+   "summary": "The House Ethics Committee has referred Mills for a criminal investigation after a wide-ranging probe of his finances, travel and conduct with women.",
+   "feed_name": "NPR",
+   "published_at": "2026-12-18T23:47:40+00:00",
+   "fetched_at": "2026-12-19T02:31:11+00:00",
+   "url": "https://www.npr.org/2026/12/18/nx-s1-6085720/cory-mills-investigation-doj-ethics-cash"
+  },
+  {
+   "id": 142,
+   "title": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts",
+   "summary": "The legislation includes several other SNAP-related provisions, such as allowing recipients to purchase hot rotisserie chickens using their food benefits.",
+   "feed_name": "NPR",
+   "published_at": "2026-12-18T15:53:15+00:00",
+   "fetched_at": "2026-12-19T02:31:11+00:00",
+   "url": "https://www.npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts"
+  },
+  {
+   "id": 71,
+   "title": "思科 CVSS 10.0 防火墙高危漏洞正被利用",
+   "summary": "思科披露了其 Secure Firewall Adaptive Security Appliance (ASA)软件和 Cisco Secure Firewall Threat Defense(FTD)的一个 CVSS 严重性评分 10.0 的漏洞。漏洞允许未经身份验证的攻击者执行任意代码，目前正被利用。漏洞源于内部缓冲处理不当，攻击者可通过向受影响设备发送特制的 HTTP 请求利用该漏洞。成功利用漏洞后，攻击者能导致设备崩溃，从而造成拒绝服务（DoS）；也可能以 root 权限执行任意代码，导致受影响设备被完全控制。安全情报公司 Censys 称，目前在线的 ASA 和 FTD 主机逾 13.2 万台，但无法评估其中有多少台存在该漏洞。",
+   "feed_name": "Solidot",
+   "published_at": "2026-12-18T15:46:54+00:00",
+   "fetched_at": "2026-12-19T02:31:07+00:00",
+   "url": "https://www.solidot.org/story?sid=86209"
+  },
+  {
+   "id": 72,
+   "title": "苹果限制账号换区",
+   "summary": "苹果中国官网发布了“更改 Apple 账户国家或地区”的新规定，将从 2027 年 1 月 21 日起实行。新规增加了 90 天的等待期。苹果称，如果你将国家或地区更改为中国大陆，或从中国大陆更改为其他国家或地区，那么临时前往其他国家或地区旅行时，你无需更改 Apple 账户的国家或地区，即可继续使用你的 Apple 设备或 Apple 账户。要将国家或地区更改为中国大陆，你的 Apple 账户必须关联一个 +86 电话号码。验证码将发送至该号码。将国家或地区更改为中国大陆后，你必须等待 90 天才能再次更改你所在的地点。”",
+   "feed_name": "Solidot",
+   "published_at": "2026-12-18T15:36:26+00:00",
+   "fetched_at": "2026-12-19T02:31:07+00:00",
+   "url": "https://www.solidot.org/story?sid=86208"
+  },
+  {
+   "id": 111,
+   "title": "The Download: Changing Hollywood’s longevity narrative",
+   "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Longevity seekers are usually the bad guys. One couple wants to flip the script. Poor Demi Moore. Or, rather, her middle-aged character in The Substance, who went to desperate, gruesome lengths…",
+   "feed_name": "MIT Technology Review",
+   "published_at": "2026-12-18T13:10:00+00:00",
+   "fetched_at": "2026-12-19T02:31:08+00:00",
+   "url": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/"
+  },
+  {
+   "id": 112,
+   "title": "Why people aren’t always on board with longevity research",
+   "summary": "Picture the scene: A woman becomes acutely aware of the toll that aging is taking on her body. She’s losing work because of it. She wants to find a way to slow or potentially reverse some of the physical effects. Can you sympathize? These efforts are usually ill-fated in films and TV shows, as you’ll…",
+   "feed_name": "MIT Technology Review",
+   "published_at": "2026-12-18T10:00:00+00:00",
+   "fetched_at": "2026-12-19T02:31:08+00:00",
+   "url": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/"
+  },
+  {
+   "id": 1,
+   "title": "本周看什么 | 最近值得一看的 9 部作品",
+   "summary": "☕️TL;DR近期佳作推荐：[韩剧]梦响年代、[电影]沧海琴声、[电影]戴高乐之战：淬炼时代、[韩剧]好搭档2、[美剧]好女儿、[台剧]我们的蓝调时光、[英剧]我是海伦、[真人秀]钢铁女人团3、[综艺 ... 查看全文",
+   "feed_name": "少数派",
+   "published_at": "2026-12-18T09:41:08+00:00",
+   "fetched_at": "2026-12-19T02:31:05+00:00",
+   "url": "https://sspai.com/post/120995"
+  },
+  {
+   "id": 2,
+   "title": "具透 Plus：近期你可能感兴趣的小众硬件和外设",
+   "summary": "iPhone13mini，现（拟）以Android提供考验小屏手机党诚意的时刻（又）到了。2022年，因为找不到合适的屏幕供应商，Pebble创始人EricMigicovsky提出的SmallAndr ... 查看全文 本文为会员文章，出自 《单篇文章》 ，订阅后可阅读全文。",
+   "feed_name": "少数派",
+   "published_at": "2026-12-18T08:08:34+00:00",
+   "fetched_at": "2026-12-19T02:31:05+00:00",
+   "url": "https://sspai.com/prime/story/inside-release-notes-261218"
+  }
+ ]
+}
