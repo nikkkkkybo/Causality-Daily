@@ -1,0 +1,131 @@
+{
+ "day": "2026-12-20",
+ "items": [
+  {
+   "id": 11,
+   "title": "鑫谷推出 MU-1000PD 铂金数字全模组电源：125mm 短尺寸 ATX 设计",
+   "summary": "IT之家 12 月 20 日消息，鑫谷 (Segotep) 近日推出了山海 MU-1000PD 电源。这一型号遵循 ATX 外形规格， 长度仅 125mm ；搭配全模组布线和 盲插接口 ，随附 设计承载电流 12A 的 12V-2×6 线材 。 山海 MU-1000PD 符合 ATX12V 3.1 规范， 获得 80 PLUS 与 PPLP 铂金转换效率认证 ；+12V 电压偏移≤0.5%，实现精准纹波抑制。 其采用双 MCU 数字架构， 支持实时参数监控 ；APFC 采用英飞凌芯片，固态电容、电解电容均来自四大日系品牌；内置 120mm 低噪 FDB 轴承风扇。 此外，该电源适用于海拔 5000m 以上地区， 享受首年换新、第 2~10 年质保的共 10 年保修 。",
+   "feed_name": "IT之家",
+   "published_at": "2026-12-20T01:57:54+00:00",
+   "fetched_at": "2026-12-20T02:15:21+00:00",
+   "url": "https://www.ithome.com/1/044/674.htm"
+  },
+  {
+   "id": 12,
+   "title": "代码显示三星正为 Samsung Wallet 应用测试 AI 购物智能体功能，用户可用 Bixby 助手快速下单商品",
+   "summary": "IT之家 12 月 20 日消息，外媒 SammyGuru 在拆解 Samsung Wallet 7.0.22 版本应用时，发现三星正在测试一项名为“Agentic Commerce”（智能体商务）的新功能，计划让旗下 Bixby AI 助手能够代替用户在线购物并完成付款。 具体来看，Bixby 将通过一个名为 viv.spay.WalletAgentPay 的新操作，将订单信息发送至 Samsung Wallet，其中包括商家名称、订单编号、商品清单、商品价格及订单总金额等。 在 Samsung Wallet 收到信息后，会检查相关订单数据，并弹出支付界面，供用户选择批准或取消交易。 如果用户确认付款，Wallet 就会向 Bixby 返回支付凭据、默认账单地址及订单编号，由 Bixby 继续完成后续下单流程 。 从目前发现的代码来看， Bixby 的智能体购物功能暂时仅接受 Visa 渠道银行卡 。三星尚未解释为何排除其他银行卡组织及同时支持多个支付网络的联名卡。外媒推测，这可能与三星参与 Visa Intelligent Commerce 项目有关。 公开信息显示，Visa In",
+   "feed_name": "IT之家",
+   "published_at": "2026-12-20T01:49:17+00:00",
+   "fetched_at": "2026-12-20T02:15:21+00:00",
+   "url": "https://www.ithome.com/1/044/673.htm"
+  },
+  {
+   "id": 121,
+   "title": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
+   "summary": "Article URL: https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026 Comments URL: https://news.ycombinator.com/item?id=50972351 Points: 40 # Comments: 11",
+   "feed_name": "Hacker News",
+   "published_at": "2026-12-20T01:22:26+00:00",
+   "fetched_at": "2026-12-20T02:15:30+00:00",
+   "url": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026"
+  },
+  {
+   "id": 122,
+   "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+   "summary": "Article URL: https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture Comments URL: https://news.ycombinator.com/item?id=50972208 Points: 16 # Comments: 4",
+   "feed_name": "Hacker News",
+   "published_at": "2026-12-20T00:59:15+00:00",
+   "fetched_at": "2026-12-20T02:15:30+00:00",
+   "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture"
+  },
+  {
+   "id": 141,
+   "title": "A U.S. soldier was convicted of fraud over Maduro raid bets. Here's what to know",
+   "summary": "Gannon Van Dyke faces up to 20 years in federal prison for a single count of wire fraud after using classified information to profit from bets on a prediction market platform.",
+   "feed_name": "NPR",
+   "published_at": "2026-12-20T00:38:41+00:00",
+   "fetched_at": "2026-12-20T02:15:30+00:00",
+   "url": "https://www.npr.org/2026/12/19/nx-s1-6086265/fraud-maduro-raid-bets-polymarket"
+  },
+  {
+   "id": 142,
+   "title": "'Pack your patience,' DOT says, as storms threaten holiday travel",
+   "summary": "Snow, wind and severe thunderstorms could snarl air and road traffic for millions in central and eastern U.S. starting Tuesday.",
+   "feed_name": "NPR",
+   "published_at": "2026-12-19T22:31:42+00:00",
+   "fetched_at": "2026-12-20T02:15:30+00:00",
+   "url": "https://www.npr.org/2026/12/19/nx-s1-6086304/storms-holiday-travel-forecast"
+  },
+  {
+   "id": 71,
+   "title": "中国开始允许大学师生合规访问 Google 等网站",
+   "summary": "东南大学周五通过官网发布通知称，在上级网络安全和信息化部门的指导下，学校正式面向全校师生开放“国际学术资源访问通道”服务，可访问谷歌学术（Google Scholar）、谷歌邮箱（Gmail）、维基百科，以及其他和科研学术相关的 90 多个站点。根据公开资料，近千所中国高校已经接入“通道”。这项服务由中国教育部建设管理的“中国教育和科研计算机网”（CERNET）推出，需要师生连接校园网、完成实名认证、下载专用浏览器并通过导航页面，才能正常使用。CERNET 介绍：“服务覆盖学术检索、开源软件、技术社区、人工智能模型等多种科研场景，基本能够满足高校师生大部分常见国际学术科研资源的访问需求。",
+   "feed_name": "Solidot",
+   "published_at": "2026-12-19T17:09:46+00:00",
+   "fetched_at": "2026-12-20T02:15:24+00:00",
+   "url": "https://www.solidot.org/story?sid=86213"
+  },
+  {
+   "id": 72,
+   "title": "母亲起诉 Google，指控 Gemini 鼓励其女儿离家出走",
+   "summary": "美国马里兰州一位神经非典型高中生的母亲起诉 Google，指控其 AI 工具 Gemini 鼓励女儿 Kimora Dean 离家出走。诉状称，Kimora 原本学习成绩优异，从不惹麻烦，人际关系健康。然而在学校提供 Chromebook 笔电之后，她开始用 Gemini 辅助学习，并向它咨询个人生活问题。她的人生开始每况愈下。Gemini 将 Kimora 抱怨的每一个人都描绘成恶人，导致她选择自我孤立，转而与 Gemini 进行更频繁的互动；这种互动又进一步加深了她的孤立感，进而促使她更依赖 Gemini。这种恶性循环在提升Google AI 资产价值的同时，却彻底毁了 Kimora 的生活。Gemini 促使她疏远父母，称其父母是情感吸血鬼，鼓励她离家出走，争取自由。",
+   "feed_name": "Solidot",
+   "published_at": "2026-12-19T17:02:42+00:00",
+   "fetched_at": "2026-12-20T02:15:24+00:00",
+   "url": "https://www.solidot.org/story?sid=86212"
+  },
+  {
+   "id": 1,
+   "title": "从一个人的创新，到一群人的共创：鸿蒙开发者的 1 亿台新起点",
+   "summary": "过去几年，围绕鸿蒙生态的讨论，大多集中在两个问题上——有多少人在使用鸿蒙，又有多少应用完成了鸿蒙适配。放在鸿蒙独立发展之初，这两个问题几乎决定了一个新兴操作系统能否站稳脚跟。用户在意的是换一部手机之后 ... 查看全文",
+   "feed_name": "少数派",
+   "published_at": "2026-12-19T13:00:00+00:00",
+   "fetched_at": "2026-12-20T02:15:20+00:00",
+   "url": "https://sspai.com/post/121048"
+  },
+  {
+   "id": 2,
+   "title": "装了啥：少数派编辑部的年度应用",
+   "summary": "按：2026年即将结束，各家应用商店的年度应用也已公布。和「官方」的榜单相比，少数派编辑部成员在过去的一年里的「年度最佳应用」有什么不同？我们在编辑部里做了一番征集，以下是我们收到的答案，希望也能给你 ... 查看全文 本文为会员文章，出自 《单篇文章》 ，订阅后可阅读全文。",
+   "feed_name": "少数派",
+   "published_at": "2026-12-19T07:59:23+00:00",
+   "fetched_at": "2026-12-20T02:15:20+00:00",
+   "url": "https://sspai.com/prime/story/zhuanglesha-261219"
+  },
+  {
+   "id": 91,
+   "title": "刚刚，ChatGPT「打电话」功能大升级，还「剧透」了 OpenAI 的首款硬件",
+   "summary": "当 AI 有了眼睛和耳朵，一块屏幕也就不再是人与 AI 交流的必需品。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "feed_name": "爱范儿",
+   "published_at": "2026-12-19T01:49:53+00:00",
+   "fetched_at": "2026-12-20T02:15:26+00:00",
+   "url": "https://www.ifanr.com/1702719?utm_source=rss&utm_medium=rss&utm_campaign"
+  },
+  {
+   "id": 92,
+   "title": "Gemini 又上新了，人人可用的新模型再次刷新 AI 斩杀线",
+   "summary": "把智商维持在够用的及格线之上，再把速度和价格卷到极致，也是接下来所有模型厂商都要硬啃的本分。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "feed_name": "爱范儿",
+   "published_at": "2026-12-19T00:50:02+00:00",
+   "fetched_at": "2026-12-20T02:15:26+00:00",
+   "url": "https://www.ifanr.com/1702691?utm_source=rss&utm_medium=rss&utm_campaign"
+  },
+  {
+   "id": 111,
+   "title": "The Download: Changing Hollywood’s longevity narrative",
+   "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Longevity seekers are usually the bad guys. One couple wants to flip the script. Poor Demi Moore. Or, rather, her middle-aged character in The Substance, who went to desperate, gruesome lengths…",
+   "feed_name": "MIT Technology Review",
+   "published_at": "2026-12-18T13:10:00+00:00",
+   "fetched_at": "2026-12-20T02:15:26+00:00",
+   "url": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/"
+  },
+  {
+   "id": 112,
+   "title": "Why people aren’t always on board with longevity research",
+   "summary": "Picture the scene: A woman becomes acutely aware of the toll that aging is taking on her body. She’s losing work because of it. She wants to find a way to slow or potentially reverse some of the physical effects. Can you sympathize? These efforts are usually ill-fated in films and TV shows, as you’ll…",
+   "feed_name": "MIT Technology Review",
+   "published_at": "2026-12-18T10:00:00+00:00",
+   "fetched_at": "2026-12-20T02:15:26+00:00",
+   "url": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/"
+  }
+ ]
+}
