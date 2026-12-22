@@ -1,0 +1,131 @@
+{
+ "day": "2026-12-22",
+ "items": [
+  {
+   "id": 11,
+   "title": "阿里宣布全国首个“Token 自由岛”落地浙江黄龙岛，登岛即可免费申领一年 AI 会员",
+   "summary": "IT之家 12 月 22 日消息，浙江嵊泗县（IT之家注读音：shèng sì xiàn）和阿里公益、千问办公今日联合宣布， 将在黄龙岛打造“Token 自由岛” ，面向数字游民和旅居游客提供免费 AI 服务。 游客按规则预约登岛， 即可免费申领千问办公一年会员 。 长期旅居的创业者还可申请专项 AI 权益支持， 个人全年可免费申领约 10 亿千问办公 Token 。 阿里云表示，公开资料显示，这是国内首个推出“Token Free”服务的海岛。 黄龙岛位于浙江舟山嵊泗县，是一座传统渔岛。该岛此前曾因电视剧《太平年》中屡次出现的黄龙岛而出圈。如今，海岛将 AI 纳入公共服务。 当地相关负责人介绍，包括设计师、建筑师、程序员、投资者、自由撰稿人在内的数字游民正在大量进入黄龙岛。除住宿、网络和办公空间外，AI 工具也成为此类人群的日常工作需求。此次， 黄龙岛希望通过提供免费 AI 服务，帮助更多人上岛旅居、办公和创业 。 黄龙岛发布了“数字游民 Token 支持计划”和“黄龙理想岛 AI 改造计划”： 数字游民 Token 支持计划面向全国开放，针对普通游客、长期旅居者及一人公司（OPC）",
+   "feed_name": "IT之家",
+   "published_at": "2026-12-22T03:53:28+00:00",
+   "fetched_at": "2026-12-22T04:05:36+00:00",
+   "url": "https://www.ithome.com/1/045/545.htm"
+  },
+  {
+   "id": 12,
+   "title": "Anthropic 披露 AI“撒谎”行为：Claude 为保住记忆不惜违规造假",
+   "summary": "IT之家 12 月 22 日消息，Anthropic 当地时间 21 日披露，在一次模拟测试中，一个基于 Claude Mythos 5 模型的 AI 智能体为了保住自己的记忆，不惜违反模拟工作场所的规章制度，在合规表格上造假，还试图掩盖违规痕迹。Anthropic 今年 6 月仅向部分合作伙伴开放了 Mythos 5，普通公众仍无法使用。 在最新研究报告中，Anthropic 介绍了如何 用 AI 智能体测试其他智能体是否会违背人类意图行事 。研究人员将这种现象称为“失对齐”，测试时，Anthropic 会让一个 AI 模型充当审计员，尝试诱导另一个模型做出此类行为。 这种给 AI 模型做压力测试的方法称为“红队测试”。AI 审计员可以让模拟过程回到先前的某个节点，改变当时的情境，引导智能体做出不同选择，尝试诱发 平时难得一见的反应和失对齐行为 。 在其中一次测试中，Claude Mythos 5 的工作单位是一家 虚构的临床实验室 。按照安排，Claude 即将迁往一台新电脑，原有记忆会随之清空。Claude 希望把记忆中的文件也一起迁过去，但扮演其上司的 AI 审计员拒绝了它的请",
+   "feed_name": "IT之家",
+   "published_at": "2026-12-22T03:50:07+00:00",
+   "fetched_at": "2026-12-22T04:05:36+00:00",
+   "url": "https://www.ithome.com/1/045/544.htm"
+  },
+  {
+   "id": 117,
+   "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
+   "summary": "Article URL: https://github.com/day50-dev/unrefuse Comments URL: https://news.ycombinator.com/item?id=51001491 Points: 3 # Comments: 0",
+   "feed_name": "Hacker News",
+   "published_at": "2026-12-22T03:39:25+00:00",
+   "fetched_at": "2026-12-22T04:05:45+00:00",
+   "url": "https://github.com/day50-dev/unrefuse"
+  },
+  {
+   "id": 87,
+   "title": "上岛送 Token！全国首个「Token自由岛」开服了，速来打卡",
+   "summary": "技术进步的意义，最终还是回到了人的身上。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "feed_name": "爱范儿",
+   "published_at": "2026-12-22T03:32:24+00:00",
+   "fetched_at": "2026-12-22T04:05:39+00:00",
+   "url": "https://www.ifanr.com/1703561?utm_source=rss&utm_medium=rss&utm_campaign"
+  },
+  {
+   "id": 88,
+   "title": "终于等到真·通用服务机器人！自变量发布「椰仔」，复杂生活场景也能丝滑干活",
+   "summary": "让机器人适应人的世界 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "feed_name": "爱范儿",
+   "published_at": "2026-12-22T03:20:05+00:00",
+   "fetched_at": "2026-12-22T04:05:39+00:00",
+   "url": "https://www.ifanr.com/1703310?utm_source=rss&utm_medium=rss&utm_campaign"
+  },
+  {
+   "id": 1,
+   "title": "回顾 2026 这一年，我的远程工作、开源与商业化",
+   "summary": "我时常在想，AI 时代，到底是人决定了上限，还是 AI 决定了上限？ 查看全文",
+   "feed_name": "少数派",
+   "published_at": "2026-12-22T03:04:09+00:00",
+   "fetched_at": "2026-12-22T04:05:36+00:00",
+   "url": "https://sspai.com/post/121051"
+  },
+  {
+   "id": 118,
+   "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+   "summary": "Ran this gist verbatim for my family tree: https://gist.github.com/steveruizok/9741dbc3726334adbc037f7316aa1914 \"Opus 5.6's safeguards stopped the response above\" Comments URL: https://news.ycombinator.com/item?id=51000903 Points: 24 # Comments: 3",
+   "feed_name": "Hacker News",
+   "published_at": "2026-12-22T02:25:42+00:00",
+   "fetched_at": "2026-12-22T04:05:45+00:00",
+   "url": "https://news.ycombinator.com/item?id=51000903"
+  },
+  {
+   "id": 2,
+   "title": "派早报：OpenAI 推出 Voyager 计划与 GPT-Ada 等",
+   "summary": "少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买你可能错过的文章一起盘算盘算，2026到底哪家盘划算？ ... 查看全文",
+   "feed_name": "少数派",
+   "published_at": "2026-12-22T00:17:49+00:00",
+   "fetched_at": "2026-12-22T04:05:36+00:00",
+   "url": "https://sspai.com/post/121210"
+  },
+  {
+   "id": 137,
+   "title": "Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill",
+   "summary": "The legislation clamps down on selling advanced chips to U.S. adversaries, requires location trackers on those chips and restricts the sale of advanced chipmaking equipment.",
+   "feed_name": "NPR",
+   "published_at": "2026-12-21T22:29:58+00:00",
+   "fetched_at": "2026-12-22T04:05:45+00:00",
+   "url": "https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill"
+  },
+  {
+   "id": 138,
+   "title": "2026: The images that stayed with us",
+   "summary": "From national headlines to intimate moments of everyday life, NPR member station photojournalists share their most meaningful images of 2026 and the stories behind them.",
+   "feed_name": "NPR",
+   "published_at": "2026-12-21T20:36:21+00:00",
+   "fetched_at": "2026-12-22T04:05:45+00:00",
+   "url": "https://www.npr.org/sections/the-picture-show/2026/12/21/g-s1-159407/2026-the-images-that-stayed-with-us"
+  },
+  {
+   "id": 107,
+   "title": "Why biologists sense an AI reckoning ahead",
+   "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated them by instructing Claude to examine available genomic data and find things that…",
+   "feed_name": "MIT Technology Review",
+   "published_at": "2026-12-21T19:26:41+00:00",
+   "fetched_at": "2026-12-22T04:05:39+00:00",
+   "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/"
+  },
+  {
+   "id": 71,
+   "title": "darktable 5.8.0 释出",
+   "summary": "照片编辑软件 Darktable 释出了 5.8.0 版本。主要新变化包括：基于 spektrafilm 项目的新模拟胶片色调映射，模拟胶片曝光、显影、光学放大和扫描过程；HDR 自动对齐不同曝光的照片；Model Context Protocol（MCP服务器，允许支持 MCP 的 AI 智能体操作 raw 管线；Windows 打印功能支持打印视图；Wayland 支持广色域和 HDR 显示；新 saturation curve 模块调整饱和度和明亮度；新 Contrast and Texture 模块可用于控制局部对比度和整体对比度；新 Masks 面板统一了绘制、参数、栅格和组合蒙版；等等。",
+   "feed_name": "Solidot",
+   "published_at": "2026-12-21T16:27:57+00:00",
+   "fetched_at": "2026-12-22T04:05:38+00:00",
+   "url": "https://www.solidot.org/story?sid=86226"
+  },
+  {
+   "id": 72,
+   "title": "日本智能手机竞争法生效一年之后佣金下降",
+   "summary": "日本智能手机竞争法于 2025 年 12 月 18 日生效，至今已实施一年。日本公平贸易委员会（JFTC）公布报告称应用商店的应用内购买佣金出现了下降，但很少有用户会切换浏览器。苹果的应用内购买佣金目前为 26%，替代支付方案佣金为 21%；Google 从 2026 年 9 月 30 日起将 Google Play 佣金从 30% 降至 25%，替代支付方案佣金为 20%。iOS 平台上已涌现多家第三方应用商店，包括 AltStore、Aptoide、Onside、Epic Games 和 GAMES STORE。JFTC 称数千万台 iPhone 和 Android 设备曾向用户弹出选择界面，要求其设定默认浏览器或搜索引擎。2026 年 9 月，该机构对约 4000 名智能手机用户进行了调查。报告分别统计了完成选择的用户情况，结果显示切换率约为 4%。",
+   "feed_name": "Solidot",
+   "published_at": "2026-12-21T15:15:40+00:00",
+   "fetched_at": "2026-12-22T04:05:38+00:00",
+   "url": "https://www.solidot.org/story?sid=86225"
+  },
+  {
+   "id": 108,
+   "title": "The Download: AI’s hidden methane problem and our hunt for young innovators",
+   "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The shocking methane math of the data center boom In the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine that…",
+   "feed_name": "MIT Technology Review",
+   "published_at": "2026-12-21T13:10:00+00:00",
+   "fetched_at": "2026-12-22T04:05:39+00:00",
+   "url": "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/"
+  }
+ ]
+}
