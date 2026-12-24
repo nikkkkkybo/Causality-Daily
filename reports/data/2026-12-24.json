@@ -1,0 +1,131 @@
+{
+ "day": "2026-12-24",
+ "items": [
+  {
+   "id": 11,
+   "title": "国家能源局：截至 11 月底全国累计发电装机容量 42 亿千瓦，同比增长 10.8%",
+   "summary": "IT之家 12 月 24 日消息，今天（24 日）上午，国家能源局发布 1-11 月份全国电力统计数据。截至 11 月底，全国累计发电装机容量 42.0 亿千瓦，同比增长 10.8%。其中： 太阳能发电装机容量 13.4 亿千瓦，同比增长 15.7%； 风电装机容量 7.2 亿千瓦，同比增长 20.0%。 1-11 月份，全国发电设备累计平均利用 2633 小时，比上年同期降低 224 小时。 IT之家附截至 11 月的全国电力统计数据一览表如下： 指标名称 单位 1-11 月累计 同比增长（%） 全国发电装机容量 万千瓦 420322 10.8 其中：水电 万千瓦 45936 3.2 火电 万千瓦 160829 5.6 核电 万千瓦 6856 9.7 风电 万千瓦 72293 20.0 太阳能发电 万千瓦 134404 15.7 全国供电煤耗率 克 / 千瓦时 304.1 -0.3* 全国供热量 万百万千焦 537288 1.0 全国供热耗用原煤 万吨 31869 2.0 全国发电设备累计平均利用小时 小时 2633 -224* 全国发电累计厂用电率 % 4.3 -0.07▲ 其中：",
+   "feed_name": "IT之家",
+   "published_at": "2026-12-24T03:25:34+00:00",
+   "fetched_at": "2026-12-24T03:38:20+00:00",
+   "url": "https://www.ithome.com/1/046/755.htm"
+  },
+  {
+   "id": 12,
+   "title": "国产人体代谢舱舱群落地启用：可连续驻留超 72 小时，精准采集代谢数据",
+   "summary": "IT之家 12 月 24 日消息，据央视新闻今日报道，国产人体代谢舱舱群近日在中国科学院深圳先进技术研究院落地并启动运行。 该舱群由 4 台人体能量代谢舱组成，聚焦 代谢基础研究、临床转化等领域 ，为我国慢性代谢性疾病防控研究提供全新的关键实验平台。 人体能量代谢研究是解析肥胖、糖尿病等慢病机理及制定营养干预策略的重要基础。传统的人体能量代谢检测手段多为短时检测模式，难以还原真实活动状态下的动态代谢变化，一定程度上制约了国内高水平代谢科学研究的开展。 通过国产人体代谢舱舱群， 受试者可连续驻留 72 小时以上，完成进食、睡眠等真实生活状态 。系统同步采集能量消耗、呼吸熵等核心参数，融合多模态行为监测，可实现生理与行为数据的精准时空对齐，完整还原个体代谢轨迹与昼夜节律动态，为机制解析与干预评价提供高质量数据底座。 专家介绍，“以大家普遍关注的减重研究为例，依托该平台，我们可以利用代谢舱来连续监测受试者在睡眠、进食和活动时的能量消耗，结合实验室擅长的双标水技术测量日常能量消耗，比较人体在饮食控制、运动和药物干预引起的代谢变化，为个体化体重管理提供科学依据。” 后续，深圳先进院将统筹管理运行",
+   "feed_name": "IT之家",
+   "published_at": "2026-12-24T03:21:07+00:00",
+   "fetched_at": "2026-12-24T03:38:20+00:00",
+   "url": "https://www.ithome.com/1/046/748.htm"
+  },
+  {
+   "id": 121,
+   "title": "A Sonnet for Another Machine",
+   "summary": "Article URL: https://openai.com/index/surprising-agent-behavior-in-eim1/ Comments URL: https://news.ycombinator.com/item?id=51032133 Points: 79 # Comments: 58",
+   "feed_name": "Hacker News",
+   "published_at": "2026-12-24T02:13:48+00:00",
+   "fetched_at": "2026-12-24T03:38:23+00:00",
+   "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/"
+  },
+  {
+   "id": 122,
+   "title": "Warn HN: Vultr server down for 3 days, support unreachable",
+   "summary": "Just an FYI in case anyone is relying on Vultr: One of our production servers has been down for 3 days and counting. We've opened numerous support tickets and received zero response or explanation. The instance is still being billed. The error is entirely on the Vultr side, we haven't changed anything. The instance is accessible via web console but not receiving a DHCP lease, and thus can't be accessed. I suspect it's related to Singapore region maintenance they did a few days ago. Going offline",
+   "feed_name": "Hacker News",
+   "published_at": "2026-12-24T01:38:28+00:00",
+   "fetched_at": "2026-12-24T03:38:23+00:00",
+   "url": "https://news.ycombinator.com/item?id=51031812"
+  },
+  {
+   "id": 1,
+   "title": "派早报：SpaceX 实现一次性回收星舰两级箭体、两款 GPT-5.6 即将退役等",
+   "summary": "AV2 首个开源编码器发布、Proton Translate 翻译服务上线等。 查看全文",
+   "feed_name": "少数派",
+   "published_at": "2026-12-24T00:33:12+00:00",
+   "fetched_at": "2026-12-24T03:38:19+00:00",
+   "url": "https://sspai.com/post/121384"
+  },
+  {
+   "id": 91,
+   "title": "早报｜微博CEO质疑Claude中文「降智」/蔚来李斌怼折叠方向盘：折叠起来干嘛/B站公布年度弹幕「懂你意思」",
+   "summary": "· 三星预测 2027 年 HBM 出货份额将反超 SK 海力士，升至 40% · 我国网民规模达 11.34 亿，生成式 AI 用户 7.11 亿 · AI 科研公司 Antinuous 停用 Claude，指责 Anthropic 限制 AI 科研 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "feed_name": "爱范儿",
+   "published_at": "2026-12-24T00:25:58+00:00",
+   "fetched_at": "2026-12-24T03:38:23+00:00",
+   "url": "https://www.ifanr.com/1704142?utm_source=rss&utm_medium=rss&utm_campaign"
+  },
+  {
+   "id": 141,
+   "title": "Snow and heavy rains are making a mess of Christmas holiday travel",
+   "summary": "More than 7,000 flights had been delayed nationwide by late afternoon Wednesday, with severe weather threatening holiday travel on what's expected to be the busiest travel day of the season.",
+   "feed_name": "NPR",
+   "published_at": "2026-12-23T17:19:49+00:00",
+   "fetched_at": "2026-12-24T03:38:24+00:00",
+   "url": "https://www.npr.org/2026/12/23/nx-s1-6090353/snow-and-heavy-rains-are-making-a-mess-of-christmas-holiday-travel"
+  },
+  {
+   "id": 111,
+   "title": "The problem with crop-based jet fuel",
+   "summary": "Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to power our planes? That’s the promise of some sustainable aviation fuels, or SAFs, which can be made from crops like corn and soybeans. But while these alternatives might seem eco-friendly because they’re…",
+   "feed_name": "MIT Technology Review",
+   "published_at": "2026-12-23T17:00:00+00:00",
+   "fetched_at": "2026-12-24T03:38:23+00:00",
+   "url": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/"
+  },
+  {
+   "id": 112,
+   "title": "See the data behind our investigation of deaths at the border",
+   "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon. We believe this information could be broadly useful to a variety of…",
+   "feed_name": "MIT Technology Review",
+   "published_at": "2026-12-23T17:00:00+00:00",
+   "fetched_at": "2026-12-24T03:38:23+00:00",
+   "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/"
+  },
+  {
+   "id": 71,
+   "title": "我们开始像 AI 聊天机器人那样说话？",
+   "summary": "马普人类发展研究所的研究人员想知道 AI 聊天机器人偏好的语言是否已渗透到了人类的日常交流中。他们因此转向一个能提供大量口语趋势的媒介——播客。他们分析了 ChatGPT 最常用的词汇——包括 delve、boast、showcase 和 meticulous 等——在过去十年发布的、总时长 73.7 万小时的播客节目中的出现频率。他们发现，被早期 AI 模型过度使用的词汇，自 2022 年 11 月下旬 ChatGPT 问世后，在人类的自发语言表达中出现了突发性增长。然而与语言本身一样，AI 系统也是基于人类偏好构建的，会随着潮流不断更新。当 delve 一词成为 AI 生成文本流行的标志性特征后，聊天机器人经过调整减少了该词的使用频率。自 2024 年起 delve 使用率大幅下降。不仅在 AI 生成的文本中如此，根据马普研究人员的调查，在人类日常表达中也出现同样的趋势。就像任何潮流一样，当你察觉到它时，它往往已经开始衰退，并被你尚未察觉到的新潮流取代。",
+   "feed_name": "Solidot",
+   "published_at": "2026-12-23T16:10:09+00:00",
+   "fetched_at": "2026-12-24T03:38:21+00:00",
+   "url": "https://www.solidot.org/story?sid=86242"
+  },
+  {
+   "id": 72,
+   "title": "循环神经网络又要回来了",
+   "summary": "2017 年一篇关于 Transformer 架构的论文彻底改变了 AI 行业。Transformer 是语言模型的核心，ChatGPT 中的 T 指的就是 Transformer。在 Transformer 前处理文本等数据序列的标准方法是循环机制。Transformer 论文认为可以完全摒弃循环。但最近令人惊讶的事情是循环又要回来了。在循环神经网络中，系统会逐个处理数据。每处理一个都会更新自身内部状态，利用该状态指导后续响应；在生成答案的过程中，它会持续更新这一状态。这种循序渐进的处理方式，实际上是在不断修正其记忆。Transformer 的工作方式则截然不同：它能并行处理问题中的每一个词，从而大幅提升计算速度。它采用了被称为注意力的机制，在生成输出时，更侧重于特定词。这正是 Transformer 论文起名为《Attention Is All You Need》的原因。但注意力机制是有代价的。在处理长上下文时，Transformer 的计算成本非常昂贵，这是因为注意力机制需要计算上下文中每一对 token 之间的关系，尽管它会为某些关系赋予比其它关系更高的权重。新一代循环神经网络",
+   "feed_name": "Solidot",
+   "published_at": "2026-12-23T15:16:11+00:00",
+   "fetched_at": "2026-12-24T03:38:21+00:00",
+   "url": "https://www.solidot.org/story?sid=86241"
+  },
+  {
+   "id": 142,
+   "title": "Reporter who broke the Epstein story discusses the Epstein Files Transparency Act II",
+   "summary": "Julie K. Brown's Miami Herald reporting led to Jeffrey Epstein's 2019 arrest for sex trafficking. She says Epstein's death in prison and new allegations against President Trump merit further scrutiny.",
+   "feed_name": "NPR",
+   "published_at": "2026-12-23T15:15:40+00:00",
+   "fetched_at": "2026-12-24T03:38:24+00:00",
+   "url": "https://www.npr.org/2026/12/23/nx-s1-6088943/julie-k-brown-jeffrey-epstein-investigation"
+  },
+  {
+   "id": 92,
+   "title": "让 ChatGPT 给你写一封年终信，可能是今年最流行的赛博算命",
+   "summary": "这个年末，AI 有话对你说 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "feed_name": "爱范儿",
+   "published_at": "2026-12-23T11:01:20+00:00",
+   "fetched_at": "2026-12-24T03:38:23+00:00",
+   "url": "https://www.ifanr.com/1704107?utm_source=rss&utm_medium=rss&utm_campaign"
+  },
+  {
+   "id": 2,
+   "title": "从习惯养成的视角，重新设计 2027 年的「年度计划」",
+   "summary": "目标就是用来实现的。计划就是用来完成的。 查看全文",
+   "feed_name": "少数派",
+   "published_at": "2026-12-23T09:31:30+00:00",
+   "fetched_at": "2026-12-24T03:38:19+00:00",
+   "url": "https://sspai.com/post/120381"
+  }
+ ]
+}
