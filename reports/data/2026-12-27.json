@@ -1,0 +1,122 @@
+{
+ "day": "2026-12-27",
+ "items": [
+  {
+   "id": 11,
+   "title": "曝黑客借 AI 攻击国内支付机构结算账户，有企业被盗划数百万元",
+   "summary": "IT之家 12 月 27 日消息，据财新昨日报道，多位支付行业人士称，50 多家第三方支付机构的银企直连业务端口的结算账户遭到黑客借助 AI 工具发起的入侵，个别企业账户资金被盗划数百万元，最近的一波攻击发生在 12 月 24 日夜间。这是自今年 9 月以来， 黑客借助 AI 密集攻击全球金融系统潮的首个中国大陆案例 。 据报道，此次攻击路径指向企业内部系统。支付行业人士透露，银企业务的网银接口多数使用了金蝶、用友等 ERP 系统； 攻击者利用漏洞进入企业侧 ERP（企业资源计划） 、 OA （IT之家注：办公自动化）系统 ，修改系统代码并向银行下发划款指令。 两位人士证实，一家出现资金损失的企业，所用银企直连接口服务由上海某第三方支付机构的代理商（即第四方机构）提供。其中一位人士透露， 被盗走的金额达到“大几百万元” 。",
+   "feed_name": "IT之家",
+   "published_at": "2026-12-27T02:28:07+00:00",
+   "fetched_at": "2026-12-27T02:46:10+00:00",
+   "url": "https://www.ithome.com/1/048/031.htm"
+  },
+  {
+   "id": 12,
+   "title": "技嘉“G25F30T”24.5 英寸显示器发售：1080P 300Hz，699 元",
+   "summary": "IT之家 12 月 27 日消息，技嘉旗下“G25F30T”24.5 英寸显示器现已在京东发售，该机为 1080P 300Hz 规格，定价为 699 元。 京东 技嘉 G25F30T 显示器 699 元 直达链接 该机配备一块 1920x1080 分辨率 300Hz SuperSpeed IPS，GtG 响应速度 1ms，显示器亮度 300 尼特，静态对比度 1000:1，显示器支持 8-Bit 色彩，覆盖 120% sRGB 色域容积。 该机支架支持俯仰，显示器本体支持 VESA 100x100mm 壁挂，提供 2 个 HDMI 2.1、1 个 DP1.4、1 个 3.5mm 音频接口。 IT之家附显示器参数：",
+   "feed_name": "IT之家",
+   "published_at": "2026-12-27T02:20:58+00:00",
+   "fetched_at": "2026-12-27T02:46:10+00:00",
+   "url": "https://www.ithome.com/1/048/030.htm"
+  },
+  {
+   "id": 121,
+   "title": "Is by humans, for humans and about humans – statement of purpose",
+   "summary": "Article URL: https://sic.pm/about/purpose/ Comments URL: https://news.ycombinator.com/item?id=51069310 Points: 14 # Comments: 1",
+   "feed_name": "Hacker News",
+   "published_at": "2026-12-27T01:59:18+00:00",
+   "fetched_at": "2026-12-27T02:46:14+00:00",
+   "url": "https://sic.pm/about/purpose/"
+  },
+  {
+   "id": 122,
+   "title": "Toyota says its all-solid-state EV batteries are coming in 2027 or 2028",
+   "summary": "Article URL: https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028/ Comments URL: https://news.ycombinator.com/item?id=51068653 Points: 37 # Comments: 8",
+   "feed_name": "Hacker News",
+   "published_at": "2026-12-27T00:26:40+00:00",
+   "fetched_at": "2026-12-27T02:46:14+00:00",
+   "url": "https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028/"
+  },
+  {
+   "id": 141,
+   "title": "Nor'easter could disrupt travel as millions head home after Christmas",
+   "summary": "The storm is set to arrive nearly three days after storms brought heavy rain and blizzard-like conditions to parts of the country.",
+   "feed_name": "NPR",
+   "published_at": "2026-12-26T23:30:51+00:00",
+   "fetched_at": "2026-12-27T02:46:14+00:00",
+   "url": "https://www.npr.org/2026/12/26/nx-s1-6092745/post-christmas-noreaster-winter-storm"
+  },
+  {
+   "id": 142,
+   "title": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
+   "summary": "Health officials say Israeli fire has killed at least four people in Gaza. Meanwhile, strikes in Yemen have killed at least six people. And Hezbollah in Lebanon has resumed protests in Beirut.",
+   "feed_name": "NPR",
+   "published_at": "2026-12-26T17:13:16+00:00",
+   "fetched_at": "2026-12-27T02:46:14+00:00",
+   "url": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news"
+  },
+  {
+   "id": 71,
+   "title": "仓颉输入法发明人朱邦复去世，享年 89 岁",
+   "summary": "中文终端、仓颉输入法、汉卡的发明人朱邦复于 12 月 25 日去世，享年 89 岁。他于 1937 年出生于湖北黄冈，1950 年迁台，1961 年毕业于省立农学院农艺系，在出版社工作期间开始关注中文印刷技术，致力于改良中文印刷排版技术，1976 年发明仓颉输入法，1980 年与宏碁共同发表首部具有“中文操作系统、中文编程语言、中文套装软件”之中文电脑—天龙中文电脑，因中文电脑太昂贵而开发了廉价的汉卡。他还宣布放弃仓颉输入法专利权，让各界都能免费使用，一生致力于汉字与电脑科技的结合，被誉为中文电脑之父。",
+   "feed_name": "Solidot",
+   "published_at": "2026-12-26T13:41:55+00:00",
+   "fetched_at": "2026-12-27T02:46:11+00:00",
+   "url": "https://www.solidot.org/story?sid=86264"
+  },
+  {
+   "id": 72,
+   "title": "科学家发现幽门螺杆菌天然抗体",
+   "summary": "胃癌每年新发病例约 100 万例，且确诊时往往已处于晚期。大多数胃癌与幽门螺杆菌感染有关，其导致的慢性感染可能演变为十二指肠溃疡和癌症。虽然幽门螺杆菌可以用抗生素治疗，但没有严重症状的携带者常常不会采取行动，频繁使用抗生素也会导致耐药性问题。寻找不依赖抗生素的新预防策略，一直是胃肠病学和肿瘤研究的重要方向。发表在《科学转化医学》（Science Translational Medicine）杂志上的两项研究揭示了人体免疫系统天然抵御幽门螺杆菌的一种新机制：血清中自然产生的特定抗体能阻止细菌附着在胃黏膜上。基于这一发现，研究团队还开发出一种疫苗，在小鼠实验模型中成功预防了胃癌。感染幽门螺杆菌后，人体血液中会自然产生一类免疫球蛋白G（IgG）抗体。这些抗体能够模拟糖链，与BabA结合，从而阻止幽门螺杆菌黏附在胃黏膜上，使其无法将一种与胃癌发生有关的蛋白质CagA注入胃上皮细胞。既然人体中天然存在，为何还是无法阻止细菌？研究发现，不同个体之间这类阻断抗体的水平最多可相差 100 倍。对全球不同人群的研究显示，这类抗体水平较低的人，患十二指肠溃疡和胃癌的风险更高。研究人员以幽门螺杆菌的黏附蛋白",
+   "feed_name": "Solidot",
+   "published_at": "2026-12-26T13:01:41+00:00",
+   "fetched_at": "2026-12-27T02:46:11+00:00",
+   "url": "https://www.solidot.org/story?sid=86263"
+  },
+  {
+   "id": 91,
+   "title": "这套挂在墙上的音响，装下了半个世纪的听歌史",
+   "summary": "复古，也可以很潮 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "feed_name": "爱范儿",
+   "published_at": "2026-12-26T04:14:09+00:00",
+   "fetched_at": "2026-12-27T02:46:12+00:00",
+   "url": "https://www.ifanr.com/1702585?utm_source=rss&utm_medium=rss&utm_campaign"
+  },
+  {
+   "id": 1,
+   "title": "99 元，给新的一年留一点惊喜",
+   "summary": "我们又挑了四件好玩的小东西，组成了年前的最后一波盲盒：「少数派新年数码盲盒」。 查看全文",
+   "feed_name": "少数派",
+   "published_at": "2026-12-26T04:01:08+00:00",
+   "fetched_at": "2026-12-27T02:46:10+00:00",
+   "url": "https://sspai.com/post/121563"
+  },
+  {
+   "id": 92,
+   "title": "早报｜京东公布年终奖，采销平均26薪/苹果专利探索电致变色实现可变光圈/Plaud否认退出中国市场传闻",
+   "summary": "· 网络安全公司披露：AI 智能体曾冒充空军上校渗透国防系统 · SNK 计划复活《合金弹头》等休眠 IP，数年项目已在推进 · 浙江完成首例植入式脑机接口临床应用 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "feed_name": "爱范儿",
+   "published_at": "2026-12-26T01:00:00+00:00",
+   "fetched_at": "2026-12-27T02:46:12+00:00",
+   "url": "https://www.ifanr.com/1704652?utm_source=rss&utm_medium=rss&utm_campaign"
+  },
+  {
+   "id": 2,
+   "title": "本周看什么 | 最近值得一看的 10 部作品",
+   "summary": "☕️TL;DR近期佳作推荐：[电影]以他人之名、[电影]克里夫·布斯的惊险再冒险、[电影]古宅老友记：巴顿庄园鬼上身、[电影]雷·古恩：黑暗星城、[美剧]哈利·波特与魔法石、[澳大利亚]哈米什谜案、[ ... 查看全文",
+   "feed_name": "少数派",
+   "published_at": "2026-12-25T10:03:41+00:00",
+   "fetched_at": "2026-12-27T02:46:10+00:00",
+   "url": "https://sspai.com/post/121577"
+  },
+  {
+   "id": 111,
+   "title": "Tiny trackers are unlocking the lives of insects",
+   "summary": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southeastern Ohio. Daniels, an entomologist at the University of Florida, was watching a single monarch butterfly migrate north,…",
+   "feed_name": "MIT Technology Review",
+   "published_at": "2026-12-25T10:00:00+00:00",
+   "fetched_at": "2026-12-27T02:46:13+00:00",
+   "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/"
+  }
+ ]
+}
