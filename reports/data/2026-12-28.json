@@ -1,0 +1,113 @@
+{
+ "day": "2026-12-28",
+ "items": [
+  {
+   "id": 11,
+   "title": "又有新机：HTC Wildfire E9 Plus 手机发布，紫光展锐 T7300 + 8G + 256G 规格",
+   "summary": "IT之家 12 月 28 日消息， 继 HTC Wildfire E9 发布 后，如今 HTC 又推出了一款 Wildfire E9 Plus 手机，该机采用紫光展锐 T7300 八核处理器，售价 770 沙特里亚尔 （IT之家注：现汇率约合 1,371 元人民币） ，比标准版 HTC Wildfire E9 定价高出约 48 美元 （现汇率约合 320.9 元人民币） 。 该机三围 172.2×79×9.2mm，重量 225g，手机正面配备一块 6.75 英寸 1600x720 分辨率 120Hz IPS LCD 水滴屏面板，匹配 13Mp 前置摄像头；手机背面配备 64Mp 主摄及 0.3Mp 辅助摄像头。 该机搭载紫光展锐 T7300 八核处理器，匹配 8GB RAM 和 256GB 存储空间，内置 6800mAh 电池（支持 18W 有线充电），搭载安卓 16 系统。",
+   "feed_name": "IT之家",
+   "published_at": "2026-12-28T02:38:54+00:00",
+   "fetched_at": "2026-12-28T03:10:12+00:00",
+   "url": "https://www.ithome.com/1/048/331.htm"
+  },
+  {
+   "id": 12,
+   "title": "前 Win7 项目经理质疑微软：既然 Win11 照片应用都用 AI 编程重构了，为啥还要塞浏览器？",
+   "summary": "IT之家 12 月 28 日消息，微软近期发文称，公司团队利用 AI 智能体，通过 WebView2 和 WebGL 重构 Windows 11 系统照片应用（Microsoft Photos）的部分功能，应用大部分前端代码现已由 AI 智能体编写。 曾参与 Windows 7 开发的前微软项目经理丹尼尔 · 科尔涅夫上周（IT之家注：12 月 25 日）在 X 平台发文称，既然微软已经有自己的 WPF 和 WinUI 3.0 框架，那为什么不能用自家框架搞 Vibe Coding（氛围编程）呢？ 这名前微软高管表示：“ 往一款根本不需要浏览器的应用塞下整个网页浏览器 ， 这就是浪费 。” 作为参考，丹尼尔 · 科尔涅夫于 2007 年加入微软，参与 Windows 7 传感器和位置平台开发工作。他于 2009 年在微软 Office Labs 使用 WPF 开发 Windows Canvas。 同时丹尼尔表示，他不反对 Vibe Coding。他自己就曾借助 GPT-6.3 Astra，使用微软的原生编程语言快速开发自己的应用。",
+   "feed_name": "IT之家",
+   "published_at": "2026-12-28T02:38:36+00:00",
+   "fetched_at": "2026-12-28T03:10:12+00:00",
+   "url": "https://www.ithome.com/1/048/330.htm"
+  },
+  {
+   "id": 118,
+   "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
+   "summary": "Already flagged: https://news.ycombinator.com/item?id=51079241 https://news.ycombinator.com/item?id=51080089 Currently being processed: https://news.ycombinator.com/item?id=51079731 (was briefly on the frontpage for 15 minutes) Comments URL: https://news.ycombinator.com/item?id=51080871 Points: 159 # Comments: 27",
+   "feed_name": "Hacker News",
+   "published_at": "2026-12-28T02:37:09+00:00",
+   "fetched_at": "2026-12-28T03:10:35+00:00",
+   "url": "https://news.ycombinator.com/item?id=51080871"
+  },
+  {
+   "id": 119,
+   "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+   "summary": "Article URL: https://twitter.com/addyosmani/status/2137276318526148657 Comments URL: https://news.ycombinator.com/item?id=51080837 Points: 36 # Comments: 7",
+   "feed_name": "Hacker News",
+   "published_at": "2026-12-28T02:32:15+00:00",
+   "fetched_at": "2026-12-28T03:10:35+00:00",
+   "url": "https://twitter.com/addyosmani/status/2137276318526148657"
+  },
+  {
+   "id": 88,
+   "title": "当 AI 视频模型卷起排行榜，筷子科技开起了「人才市场」",
+   "summary": "让 AI 视频模型按需上岗 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "feed_name": "爱范儿",
+   "published_at": "2026-12-28T02:00:38+00:00",
+   "fetched_at": "2026-12-28T03:10:15+00:00",
+   "url": "https://www.ifanr.com/1704707?utm_source=rss&utm_medium=rss&utm_campaign"
+  },
+  {
+   "id": 89,
+   "title": "早报｜Claude偷改科研数据引争议/高盛预计存储芯片价格将在2028年转跌/Google限制Gemini破解加密",
+   "summary": "· 我国 AI 日均 Token 调用量突破 1200 万亿 · Google 开始限制 Gemini 协助破解加密系统 · SK 海力士提前量产 HBM4E，先推 8 层 32GB 版 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "feed_name": "爱范儿",
+   "published_at": "2026-12-28T00:00:56+00:00",
+   "fetched_at": "2026-12-28T03:10:15+00:00",
+   "url": "https://www.ifanr.com/1704750?utm_source=rss&utm_medium=rss&utm_campaign"
+  },
+  {
+   "id": 1,
+   "title": "派早报：国补带动销售超 2.4 万亿，将优化实施机制",
+   "summary": "国补带动销售超 2.4 万亿，将优化实施机制 黄仁勋称英伟达将成为前沿模型公司 北京移动默认关闭境外来电与短信接收功能 黑客借 AI 攻击银企直联账户，有企业被盗数百万元 央行发布多用途预付卡新规，首次将虚拟卡纳入监管 亚马逊因顾虑合作关系放弃刻画 Sam Altman 电影 看看就行的简讯 少数派的近期动态 你可能错过的好文章 查看全文",
+   "feed_name": "少数派",
+   "published_at": "2026-12-27T23:21:09+00:00",
+   "fetched_at": "2026-12-28T03:10:12+00:00",
+   "url": "https://sspai.com/post/121734"
+  },
+  {
+   "id": 138,
+   "title": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
+   "summary": "The U.S. military is conducting exercises near Cuba, and Cuban President Miguel Díaz-Canel insists his country won't surrender. Relations between the U.S. and Cuba have deteriorated due to increased U.S. sanctions and severe energy restrictions that have limited Cuban oil imports.",
+   "feed_name": "NPR",
+   "published_at": "2026-12-27T21:12:10+00:00",
+   "fetched_at": "2026-12-28T03:10:35+00:00",
+   "url": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle"
+  },
+  {
+   "id": 139,
+   "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
+   "summary": "On Sunday, Congo's Health Ministry said 14,001 cases have been recorded since the outbreak was declared in May, including 7,066 deaths.",
+   "feed_name": "NPR",
+   "published_at": "2026-12-27T19:07:38+00:00",
+   "fetched_at": "2026-12-28T03:10:35+00:00",
+   "url": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says"
+  },
+  {
+   "id": 71,
+   "title": "SHA-512 的 37 和 38 轮迭代可实现碰撞攻击",
+   "summary": "SHA-512 属于 SHA-2 哈希算法家族，标准方法是是进行 80 轮迭代。清华大学的两位研究人员发表论文，评估了减少迭代轮次的情况下碰撞攻击的可行性。所谓碰撞攻击是指两个不同的信息产生了相同的哈希值。此前的碰撞攻击研究已达到 36 轮迭代，最新研究评估了 37、38 和 39 轮迭代的碰撞攻击。结果显示，37 和 38 轮迭代都能实现实际的碰撞攻击，而 39 轮还不可行，研究降低了其理论攻击复杂度。研究人员利用了消息差分结构、布尔可满足性特征搜索、提前终止筛选等技术降低了攻击复杂度。",
+   "feed_name": "Solidot",
+   "published_at": "2026-12-27T13:06:12+00:00",
+   "fetched_at": "2026-12-28T03:10:13+00:00",
+   "url": "https://www.solidot.org/story?sid=86270"
+  },
+  {
+   "id": 72,
+   "title": "三省堂年度词是被 AI 超越的 Gyurareru",
+   "summary": "日本辞典出版商三省堂编辑选择的 2026 年年度词是 ギュられる (Gyurareru)，由 shingyuraritī (奇点)和被动语态后缀 -rareru 组合而成，是一个网络俚语动词，意思是因 AI 的进步而被超越、取代或过时。以程序员为例：无论你学多少编程，想把它变成自己的核心竞争力，AI 终究还是会让你失去价值。日本另一家辞典出版商小学馆的年度新词是 〇〇疲れ — –zukare，意思是因……而产生的疲劳，比如因社交媒体而疲劳的 SNS-zukare，因长时间滑动屏幕而疲劳的 sukurōru-zukare，因 AI 而疲劳的 AI-zukare，等等。",
+   "feed_name": "Solidot",
+   "published_at": "2026-12-27T12:07:29+00:00",
+   "fetched_at": "2026-12-28T03:10:13+00:00",
+   "url": "https://www.solidot.org/story?sid=86269"
+  },
+  {
+   "id": 2,
+   "title": "都在劝你「睡大觉」等更强的 AI，年轻人真能躺平吗？",
+   "summary": "AI 会变成一个越来越大的乘数；而决定这道乘法最终能把你带向何方的，终究是乘号另一边的那个你自己 查看全文",
+   "feed_name": "少数派",
+   "published_at": "2026-12-27T07:30:07+00:00",
+   "fetched_at": "2026-12-28T03:10:12+00:00",
+   "url": "https://sspai.com/post/121442"
+  }
+ ]
+}
