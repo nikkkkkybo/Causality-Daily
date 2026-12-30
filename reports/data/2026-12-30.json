@@ -1,0 +1,131 @@
+{
+ "day": "2026-12-30",
+ "items": [
+  {
+   "id": 11,
+   "title": "某厂子系阔直板曝光：测试 6.3 英寸-6.4 英寸左右阔屏，预计为小米 REDMI 旗下",
+   "summary": "IT之家 12 月 30 日消息，微博博主 @数码闲聊站 今日发文，曝光某厂子系第一台阔直板机型。该机目前的早期测试方案为 6.3 英寸-6.4 英寸左右阔屏， 屏幕比例 16:9 ， 争取四等边设计 ，主打大电池、性能。 后续有用户在评论区表示：“屏幕太小，大一点吧”，博主回复称：“去门店看看华子阔，真不算小了”；另一名用户询问道：“裤子都能系统更新全局超高刷，其他家也可以系统更新全局超高刷的吗？”，博主回复称：“目前看其他家没有给旧机 OTA 的动作。” 结合博主文中暗示及评论区猜测，预计该机为小米 REDMI 旗下。 据IT之家此前援引博主消息 ，安卓某厂子系阔直板规划有 2K 高刷屏、万级大电池、1511/1115 系对称式双扬声器等配置，预计归属小米 REDMI 旗下。",
+   "feed_name": "IT之家",
+   "published_at": "2026-12-30T03:15:03+00:00",
+   "fetched_at": "2026-12-30T03:41:10+00:00",
+   "url": "https://www.ithome.com/1/049/570.htm"
+  },
+  {
+   "id": 12,
+   "title": "“硬核”应对新年假期网络安全威胁：日本金融巨头瑞穗银行将暂时关闭网银等线上服务",
+   "summary": "IT之家 12 月 30 日消息，日本金融巨头瑞穗银行当地时间昨日宣布，计划从当地时间 2027 年 1 月 1 日 02:00 至 1 月 3 日 08:00 暂停网上银行、应用程序、电话银行服务 ，用户如有紧急交易需求需使用线下 ATM 机。 瑞穗银行表示，当前并未发现系统出现故障或是遭遇未经授权的访问，但 为了确保系统安全还是决定采取暂停在线服务的预防措施 。该企业对客户带来的不便深表歉意。 由于新年属于公众假日，企业网络安全团队也存在部分休息的情况， 这可能导致面临突发网络安全事件时无法快速应对 ，使得损失进一步扩大，故而新年也是黑客发起攻击的有利时机。 日本自 2026 年以来发生了大量的数据泄露事件，瑞穗银行采取暂停服务的“主动型”防御策略虽可降低网络安全风险，但 无疑也是一种“自损一千”的行为 。 延伸阅读 瑞穗银行是日本三大商业银行之一，另外两家为三菱 UFJ 银行和三井住友银行，该行于 2002 年由第一劝业银行、富士银行和日本兴业银行合并而成，隶属瑞穗金融集团，主要面向个人、中小企业及地方政府开展银行业务。 2026 年日本信息外泄事件频发。据日本共同社 2026 ",
+   "feed_name": "IT之家",
+   "published_at": "2026-12-30T03:14:05+00:00",
+   "fetched_at": "2026-12-30T03:41:10+00:00",
+   "url": "https://www.ithome.com/1/049/569.htm"
+  },
+  {
+   "id": 121,
+   "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
+   "summary": "Article URL: https://soullessmusic.com/articles/biggest-ai-artists-december-2026 Comments URL: https://news.ycombinator.com/item?id=51113632 Points: 18 # Comments: 12",
+   "feed_name": "Hacker News",
+   "published_at": "2026-12-30T02:47:06+00:00",
+   "fetched_at": "2026-12-30T03:41:24+00:00",
+   "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026"
+  },
+  {
+   "id": 1,
+   "title": "App+1 | TypingVE：用 Vim 或 Emacs 的方式全局移动光标",
+   "summary": "你可以像 Vim 一样切换模式后操作操作光标，像 Emacs 一样直接使用组合键快速移动。 查看全文",
+   "feed_name": "少数派",
+   "published_at": "2026-12-30T02:13:39+00:00",
+   "fetched_at": "2026-12-30T03:41:10+00:00",
+   "url": "https://sspai.com/post/121562"
+  },
+  {
+   "id": 122,
+   "title": "Show HN: VG – A heterogeneous parallel language for CPUs and GPUs",
+   "summary": "Hi HN, I'm developing a new programming language called VG, which I hope it allows user to comfortably writing both CPU and GPU codes. At very begining I was just tormented by CG homework, because I really don't like the way GL pass data between CPU and GPU. I want a language which can pass data by argument, and easily enough to use, at least easier than vulkan. I really think exiting GPU programming model always ask users to determine something they don't need. VG is tring to make programmer ju",
+   "feed_name": "Hacker News",
+   "published_at": "2026-12-30T02:00:08+00:00",
+   "fetched_at": "2026-12-30T03:41:24+00:00",
+   "url": "https://github.com/Kaiyao-Ge/vg-api"
+  },
+  {
+   "id": 91,
+   "title": "「没 2.0T 和三电机就是伪旗舰」！阿维塔 T09 开启盲订，要把天花板顶回 50 万级",
+   "summary": "Make 阿维塔 Great Again. #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "feed_name": "爱范儿",
+   "published_at": "2026-12-30T01:20:13+00:00",
+   "fetched_at": "2026-12-30T03:41:12+00:00",
+   "url": "https://www.ifanr.com/1705357?utm_source=rss&utm_medium=rss&utm_campaign"
+  },
+  {
+   "id": 92,
+   "title": "真闹心！最强 Gemini 被「零元购」了，2026 年 AI 圈迎来荒诞收尾",
+   "summary": "功夫再高，也怕菜刀 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "feed_name": "爱范儿",
+   "published_at": "2026-12-30T01:04:43+00:00",
+   "fetched_at": "2026-12-30T03:41:12+00:00",
+   "url": "https://www.ifanr.com/1705335?utm_source=rss&utm_medium=rss&utm_campaign"
+  },
+  {
+   "id": 2,
+   "title": "派早报：摩尔线程发布 MTT S180 显卡等多款新品、2027 年两新政策公布等",
+   "summary": "腾讯推出个人 AI 助手小元，腾势 Z 纯电跑车正式上市等。 查看全文",
+   "feed_name": "少数派",
+   "published_at": "2026-12-29T23:54:14+00:00",
+   "fetched_at": "2026-12-30T03:41:10+00:00",
+   "url": "https://sspai.com/post/121914"
+  },
+  {
+   "id": 141,
+   "title": "UN Condemns U.S. Strikes while Miami cheers",
+   "summary": "International criticism of the U.S. strikes on Cuba is growing, while reactions from Havana and Miami reflect sharply differing views of Washington's actions.",
+   "feed_name": "NPR",
+   "published_at": "2026-12-29T22:11:00+00:00",
+   "fetched_at": "2026-12-30T03:41:24+00:00",
+   "url": "https://www.npr.org/2026/12/29/nx-s1-6094504/un-condemns-u-s-strikes-while-miami-cheers"
+  },
+  {
+   "id": 142,
+   "title": "Report says New Jersey organ transplant organization's practices put patients at risk",
+   "summary": "According to a new congressional report, an organ procurement organization in New Jersey and a hospital in New York have engaged in unethical actions.",
+   "feed_name": "NPR",
+   "published_at": "2026-12-29T22:08:49+00:00",
+   "fetched_at": "2026-12-30T03:41:24+00:00",
+   "url": "https://www.npr.org/2026/12/29/nx-s1-6095295/report-says-new-jersey-organ-transplant-organizations-practices-put-patients-at-risk"
+  },
+  {
+   "id": 71,
+   "title": "世界最大光学望远镜完成首次圆顶半圈转动",
+   "summary": "欧洲南方天文台正在智利阿塔卡马沙漠建造世界最大的光学望远镜极大望远镜。虽然望远镜要到 2029 年才投入运行，但最近它实现了一个重要里程碑：工程师利用望远镜的电动系统将整个圆顶旋转了 180 度。望远镜圆顶高 262 英尺，直径 305 英尺，重量超过 1300 万磅，要移动如此庞然大物绝非易事。圆顶的运动与望远镜本体是相互独立的，这一设计旨在减少振动并提升观测清晰度。为让圆顶实现精准旋转，望远镜采用了一套类似于迷你铁路的系统，只不过是倒置的。圆顶架设在 36 辆独立的台车上，圆顶底部装有轨道，通过在车轮子上滚动实现转动。180 度的半圈转动耗时约 100 分钟，转动速度为每秒 0.03 度，以便工程师能随时检查并确保各部件运行正常。一旦望远镜投入使用，完成同样的半圈转动仅需 90 秒。",
+   "feed_name": "Solidot",
+   "published_at": "2026-12-29T16:00:01+00:00",
+   "fetched_at": "2026-12-30T03:41:11+00:00",
+   "url": "https://www.solidot.org/story?sid=86292"
+  },
+  {
+   "id": 72,
+   "title": "Google 称其 Gemini 4 Hydrogen 和 Carbon 代码被盗",
+   "summary": "Google 官方博客称，12 月 24-25 日该公司一个托管 Gemini 模型的独立云测试环境遭到入侵，攻击者利用涉及一个员工凭证的漏洞拷贝了 Gemini 4 Hydrogen 和 Gemini 4 Carbon 模型代码的副本。Google 已经切断了攻击者的访问，目前没有迹象表明模型遭到篡改、有内部人员参与，或客户数据、用户数据及训练数据被未经授权访问，也没有发现任何证据表明攻击者接触过其它模型，包括尚未发布的下一代模型产品。Google 正与执法部门合作对此次事件展开调查，查明攻击者身份。",
+   "feed_name": "Solidot",
+   "published_at": "2026-12-29T15:02:49+00:00",
+   "fetched_at": "2026-12-30T03:41:11+00:00",
+   "url": "https://www.solidot.org/story?sid=86291"
+  },
+  {
+   "id": 111,
+   "title": "How will we know when we’ve found life beyond Earth?",
+   "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. Fifty years ago, an ungainly robot stood alone on the cold dry plains of Mars’s Chryse Planitia, extended its sampler arm, and scooped up a…",
+   "feed_name": "MIT Technology Review",
+   "published_at": "2026-12-29T10:00:00+00:00",
+   "fetched_at": "2026-12-30T03:41:12+00:00",
+   "url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/"
+  },
+  {
+   "id": 112,
+   "title": "Four predictions for cybersecurity in 2027",
+   "summary": "In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world’s biggest companies or government agencies were immune. Over a single week in November, outages related to software updates—some rushed out to fix AI-discovered flaws—hit Microsoft, Amazon Web Services, JPMorgan Chase, Apple,…",
+   "feed_name": "MIT Technology Review",
+   "published_at": "2026-12-29T10:00:00+00:00",
+   "fetched_at": "2026-12-30T03:41:12+00:00",
+   "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/"
+  }
+ ]
+}
